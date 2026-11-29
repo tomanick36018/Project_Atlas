@@ -1,49 +1,49 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-11-28 14:02:07*
+*Laatst bijgewerkt: 2026-11-29 14:04:06*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `7.7` / `60` (`12.8%` behaald)
 * **Vermoeidheid (ATL):** `4.2` | **Vorm (TSB):** `3.5`
 * **Status:** **🔵 Fris / Herstel**
-* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (36 ms)`
+* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (19 ms)`
 
 ---
 
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> Focus on Priority 1 (Zone 2 Aerobic Base Cycling). Given your current low CTL (7.65) and recent inactivity, an aerobic cycling session provides the cleanest high-yield aerobic stimulus to rebuild your baseline with zero impact stress, preserving your joints while starting your progressive CTL build.
+> Given your severely suppressed HRV (19 ms) and strict recovery protocols, high-intensity quality sessions are strictly prohibited today. You must prioritize Priority 1: a low-impact Zone 2 Aerobic Base cycling or easy recovery session to stimulate blood flow without taxing your central nervous system.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Cycling - Zone 2 Aerobic Base Builder
-* **Intensiteit:** `Zone 2 (55-75% FTP, 142-193W, HR 120-140 bpm)`
-* **Workout details:** 60 minutes continuous indoor or outdoor ride strictly in Zone 2. Warm up 10 min, 45 min steady Zone 2 at 85-95 RPM, 5 min cool down.
-* **Waarom:** *Safely initiates the CTL rebuild target (+1-2 CTL/week) without impact stress on detrained connective tissues, leveraging your strong e-bike commuting foundation.*
+### 🥇 Prioriteit 1: Cycling - Zone 2 Aerobic Base Spin
+* **Intensiteit:** `Zone 2`
+* **Workout details:** 45 minutes easy spinning at 55-65% FTP (approx. 140-160W), maintaining a cadence of 90-95 RPM.
+* **Waarom:** *Accommodates your low HRV status by keeping stress purely aerobic and low-impact, avoiding central nervous system overload while maintaining movement consistency.*
 
-### 🥈 Prioriteit 2: Strength - Cycling Torque & Upper Aesthetics Strength
-* **Intensiteit:** `RPE 7-8/10 (Heavy/Controlled)`
-* **Workout details:** 4x6 Barbell Back Squats (70-80kg), 3x8 Deadlifts (80-90kg), 3x10 Overhead Press, 3x12 Bench Press, 3x15 Bicep Curls & Core Sandbag Holds (70kg).
-* **Waarom:** *Builds posterior chain torque for cycling power and core stability for running economy while fulfilling upper-body aesthetic targets without adding cardiovascular fatigue.*
+### 🥈 Prioriteit 2: Recovery - Active Recovery & Mobility
+* **Intensiteit:** `Zone 1`
+* **Workout details:** 30 minutes of dynamic stretching, foam rolling, and light core stability work (planks, dead bugs).
+* **Waarom:** *Allows total cardiovascular rest while addressing tissue stiffness and promoting parasympathetic recovery given the 19 ms HRV reading.*
 
-### 🥉 Prioriteit 3: Running - 5km Pyramidal Aerobic Run with Strides
-* **Intensiteit:** `Zone 2 with Zone 4 Strides`
-* **Workout details:** 5km easy Zone 2 run at smooth, conversational pace. Finish with 4x15-second controlled Zone 4 acceleration strides on flat ground with 45s walking recovery.
-* **Waarom:** *Provides sport-specific running volume for your 5km goal while maintaining the 70/30 pyramidal distribution and introducing minimal neuromuscular speed work.*
+### 🥉 Prioriteit 3: Recovery - Full Rest Day
+* **Intensiteit:** `Rest`
+* **Workout details:** Complete rest from structured training and commuting.
+* **Waarom:** *Absolute safest option if you feel acute lethargy or mental fatigue from the suppressed HRV status, ensuring you are fresh for upcoming quality work.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate fatigue is practically zero (ATL 4.15, positive TSB), indicating maximum physical freshness but high acute structural vulnerability due to extended inactivity. HRV is modest at 36 ms with missing sleep data, requiring a controlled stimulus to kickstart adaptations without causing excessive muscle damage or autonomic stress.
+Today's recovery status shows a suppressed HRV value of 19 ms, indicating significant autonomic fatigue or stress. While immediate ATL is low at 4.16, the nervous system is compromised, ruling out high-intensity efforts today despite a low CTL of 7.65.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Acute training status shows severe detraining across the past 21 days (only 1 logged session, load 30, total volume 0.57 hours). Adaptation rate is stagnant, and tendon resiliency is low. Re-establishing regular daily frequency with low-to-moderate stress is required before introducing high-volume quality sessions.
+Over the past 21 days, training volume has been extremely low with only 1 session totaling 0.57 hours and a load of 30. Acute training load (ATL) is minimal, but the low baseline means any sudden spikes must be carefully managed to safely build toward the target CTL of 60.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Long-term fitness (CTL) has decayed significantly from summer training peaks down to a baseline of 7.65. Reaching the target CTL of 60 requires a structured, progressive ramp rate of +1 to +2 CTL per week over the coming months. Adhering to the 70/30 Pyramidal distribution is critical to rebuilding your aerobic engine safely without injury.
+The 180-day macro trend reveals inconsistent training blocks and long periods of inactivity, keeping fitness (CTL) suppressed at 7.65. Reaching the target CTL of 60 requires establishing a consistent weekly cadence adhering to the 70/30 pyramidal distribution.

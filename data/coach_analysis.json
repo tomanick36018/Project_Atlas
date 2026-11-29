@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 14:02:07.751775",
+  "generated": "2026-11-29 14:04:06.346697",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 4.2,
     "Form_TSB": 3.5
   },
-  "daily_load_assessment": "Immediate fatigue is practically zero (ATL 4.15, positive TSB), indicating maximum physical freshness but high acute structural vulnerability due to extended inactivity. HRV is modest at 36 ms with missing sleep data, requiring a controlled stimulus to kickstart adaptations without causing excessive muscle damage or autonomic stress.",
-  "acute_status_assessment_3_weeks": "Acute training status shows severe detraining across the past 21 days (only 1 logged session, load 30, total volume 0.57 hours). Adaptation rate is stagnant, and tendon resiliency is low. Re-establishing regular daily frequency with low-to-moderate stress is required before introducing high-volume quality sessions.",
-  "sport_trend_assessment_6_months": "Long-term fitness (CTL) has decayed significantly from summer training peaks down to a baseline of 7.65. Reaching the target CTL of 60 requires a structured, progressive ramp rate of +1 to +2 CTL per week over the coming months. Adhering to the 70/30 Pyramidal distribution is critical to rebuilding your aerobic engine safely without injury.",
-  "coach_verdict": "Focus on Priority 1 (Zone 2 Aerobic Base Cycling). Given your current low CTL (7.65) and recent inactivity, an aerobic cycling session provides the cleanest high-yield aerobic stimulus to rebuild your baseline with zero impact stress, preserving your joints while starting your progressive CTL build.",
+  "daily_load_assessment": "Today's recovery status shows a suppressed HRV value of 19 ms, indicating significant autonomic fatigue or stress. While immediate ATL is low at 4.16, the nervous system is compromised, ruling out high-intensity efforts today despite a low CTL of 7.65.",
+  "acute_status_assessment_3_weeks": "Over the past 21 days, training volume has been extremely low with only 1 session totaling 0.57 hours and a load of 30. Acute training load (ATL) is minimal, but the low baseline means any sudden spikes must be carefully managed to safely build toward the target CTL of 60.",
+  "sport_trend_assessment_6_months": "The 180-day macro trend reveals inconsistent training blocks and long periods of inactivity, keeping fitness (CTL) suppressed at 7.65. Reaching the target CTL of 60 requires establishing a consistent weekly cadence adhering to the 70/30 pyramidal distribution.",
+  "coach_verdict": "Given your severely suppressed HRV (19 ms) and strict recovery protocols, high-intensity quality sessions are strictly prohibited today. You must prioritize Priority 1: a low-impact Zone 2 Aerobic Base cycling or easy recovery session to stimulate blood flow without taxing your central nervous system.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Aerobic Base Builder",
+      "session_title": "Zone 2 Aerobic Base Spin",
       "sport_type": "Cycling",
-      "intensity": "Zone 2 (55-75% FTP, 142-193W, HR 120-140 bpm)",
-      "workout_details": "60 minutes continuous indoor or outdoor ride strictly in Zone 2. Warm up 10 min, 45 min steady Zone 2 at 85-95 RPM, 5 min cool down.",
-      "reason": "Safely initiates the CTL rebuild target (+1-2 CTL/week) without impact stress on detrained connective tissues, leveraging your strong e-bike commuting foundation."
+      "intensity": "Zone 2",
+      "workout_details": "45 minutes easy spinning at 55-65% FTP (approx. 140-160W), maintaining a cadence of 90-95 RPM.",
+      "reason": "Accommodates your low HRV status by keeping stress purely aerobic and low-impact, avoiding central nervous system overload while maintaining movement consistency."
     },
     "priority_2": {
-      "session_title": "Cycling Torque & Upper Aesthetics Strength",
-      "sport_type": "Strength",
-      "intensity": "RPE 7-8/10 (Heavy/Controlled)",
-      "workout_details": "4x6 Barbell Back Squats (70-80kg), 3x8 Deadlifts (80-90kg), 3x10 Overhead Press, 3x12 Bench Press, 3x15 Bicep Curls & Core Sandbag Holds (70kg).",
-      "reason": "Builds posterior chain torque for cycling power and core stability for running economy while fulfilling upper-body aesthetic targets without adding cardiovascular fatigue."
+      "session_title": "Active Recovery & Mobility",
+      "sport_type": "Recovery",
+      "intensity": "Zone 1",
+      "workout_details": "30 minutes of dynamic stretching, foam rolling, and light core stability work (planks, dead bugs).",
+      "reason": "Allows total cardiovascular rest while addressing tissue stiffness and promoting parasympathetic recovery given the 19 ms HRV reading."
     },
     "priority_3": {
-      "session_title": "5km Pyramidal Aerobic Run with Strides",
-      "sport_type": "Running",
-      "intensity": "Zone 2 with Zone 4 Strides",
-      "workout_details": "5km easy Zone 2 run at smooth, conversational pace. Finish with 4x15-second controlled Zone 4 acceleration strides on flat ground with 45s walking recovery.",
-      "reason": "Provides sport-specific running volume for your 5km goal while maintaining the 70/30 pyramidal distribution and introducing minimal neuromuscular speed work."
+      "session_title": "Full Rest Day",
+      "sport_type": "Recovery",
+      "intensity": "Rest",
+      "workout_details": "Complete rest from structured training and commuting.",
+      "reason": "Absolute safest option if you feel acute lethargy or mental fatigue from the suppressed HRV status, ensuring you are fresh for upcoming quality work."
     }
   },
   "post_workout_recovery": {}

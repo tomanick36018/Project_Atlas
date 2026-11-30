@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 14:03:39.153524",
+  "generated": "2026-11-30 16:45:02.944543",
   "profile_config": {
     "athlete": {
       "sports": [
@@ -53,12 +53,12 @@
   },
   "current_training_block": {
     "period_days": 21,
-    "start": "2026-11-08",
-    "end": "2026-11-28",
-    "sessions": 1,
-    "hours": 0.57,
-    "training_load": 30,
-    "running_sessions": 1,
+    "start": "2026-11-10",
+    "end": "2026-11-30",
+    "sessions": 2,
+    "hours": 1.18,
+    "training_load": 53,
+    "running_sessions": 2,
     "cycling_sessions": 0,
     "ebike_sessions": 0,
     "quality_sessions": 0
@@ -3388,10 +3388,29 @@
         "distance_km": 0
       },
       "quality": false
+    },
+    "2026-11-30": {
+      "sessions": 1,
+      "training_load": 23,
+      "hours": 0.61,
+      "distance_km": 5.2,
+      "running": {
+        "sessions": 1,
+        "distance_km": 5.2
+      },
+      "cycling_performance": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "cycling_commute": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "quality": false
     }
   },
   "performance_trends": {
-    "generated": "2026-11-29 14:03:39.117286",
+    "generated": "2026-11-30 16:45:02.917829",
     "cycling": {
       "rides_last_180_days": 20,
       "best_ftp": 246,
@@ -3401,14 +3420,14 @@
     }
   },
   "fitness_state": {
-    "CTL": 7.652317,
-    "ATL": 4.1552005,
-    "resting_hr": 56,
+    "CTL": 7.837612,
+    "ATL": 6.184347,
+    "resting_hr": 60,
     "weight": 73.0
   },
   "garmin_data": {
     "sleep_score": "",
     "hrv_status": "",
-    "hrv_value": 19
+    "hrv_value": 28
   }
 }

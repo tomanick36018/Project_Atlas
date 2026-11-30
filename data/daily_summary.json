@@ -3323,5 +3323,24 @@
       "distance_km": 0
     },
     "quality": false
+  },
+  "2026-11-30": {
+    "sessions": 1,
+    "training_load": 23,
+    "hours": 0.61,
+    "distance_km": 5.2,
+    "running": {
+      "sessions": 1,
+      "distance_km": 5.2
+    },
+    "cycling_performance": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "cycling_commute": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "quality": false
   }
 }

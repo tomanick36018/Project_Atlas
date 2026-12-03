@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 23:40:45.850432",
+  "generated": "2026-12-03 04:48:19.081843",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "Today's recovery markers reveal a low HRV value of 29 ms, signalling heightened stress on your autonomic nervous system. Yesterday's running load (TL 40) added acute stress onto a severely detrained base. High-intensity quality intervals are strictly prohibited today until HRV stabilizes.",
-  "acute_status_assessment_3_weeks": "Over the past 21 days, you have completed only 3 sessions totaling 1.92 hours and 93 training load points. Your acute training load (ATL 10.7) and chronic load (CTL 8.6) reflect a severe fitness deficit. Immediate focus must be on consistent, safe volume accumulation rather than premature high-intensity spikes.",
-  "sport_trend_assessment_6_months": "Your 6-month macro trend shows a significant drop from your peak summer volume down to a low CTL of 8.6. Your goal of CTL 60 is achievable, but requires a strict, progressive ramp rate of +1 to +2 CTL per week. Rebuilding your aerobic engine via Zone 2 work and foundational strength is mandatory to support future VO2max work.",
-  "coach_verdict": "Due to your compromised HRV (29 ms) and critical need for base aerobic rebuild, high-intensity intervals are off the table today. Focus on Priority 1: Zone 2 Endurance Ride to safely collect low-stress training volume without worsening autonomic fatigue.",
+  "daily_load_assessment": "Current fitness (CTL) is 8.6 with acute fatigue (ATL) at 10.7, resulting in a slightly negative TSB. Since no subjective recovery data or sleep scores were transmitted, we must rely strictly on the recent training block which shows a very low volume (3 sessions, 1.92 hours over the last 21 days). Today is a blank slate to rebuild consistency safely.",
+  "acute_status_assessment_3_weeks": "The 3-week window reflects an undertrained state with minimal stimulus (only 3 running sessions and 93 TSS accumulated over 21 days). The targeted CTL of 60 requires a methodical ramp rate of +1 to +2 per week, meaning we need to immediately establish a reliable routine without overreaching, balancing foundational Zone 2 work with controlled strength sessions.",
+  "sport_trend_assessment_6_months": "Looking across the 180-day sport trend, training has been highly sporadic with long gaps in consistency, leading to the current low CTL baseline of ~8.6. While previous isolated outdoor rides showed high peak loads (e.g., 200+ TSS), sustainable progress toward the 5km running and cycling power milestones demands strict adherence to the 70/30 pyramidal distribution and regular weekly frequency.",
+  "coach_verdict": "Focus on Priority 1 today: execute a foundational Zone 2 aerobic run to stimulate cardiovascular adaptation and build the base safely. Avoid high-intensity quality intervals today due to the overall lack of recent training consistency and missing recovery metrics.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Aerobic Engine Builder",
-      "sport_type": "Cycling",
-      "intensity": "Zone 2 (145-165W, HR < 145 bpm)",
-      "workout_details": "60 to 75 minutes steady low-intensity cycling. Keep cadence at 85-95 RPM. Keep power strictly between 145W and 165W (56-64% FTP) and HR below 145 bpm. Optional: 10 minutes core plank work post-ride.",
-      "reason": "Top priority due to compromised HRV (29 ms). Builds baseline aerobic volume and CTL safely without overloading the cardiovascular or nervous system."
+      "session_title": "Zone 2 Aerobic Base Run",
+      "sport_type": "Running",
+      "intensity": "Zone 2 (RPE 4-5/10, Heart Rate ~130-145 bpm)",
+      "workout_details": "10 min warm-up jog, 30 min steady Zone 2 running maintaining conversational pace, 5 min cool-down and light static stretching.",
+      "reason": "Directly targets the 70/30 pyramidal distribution rule by building the aerobic engine and running efficiency for your 5km goal without incurring excessive fatigue."
     },
     "priority_2": {
-      "session_title": "Torque & Structural Strength Conditioning",
+      "session_title": "Lower Body Torque & Core Strength",
       "sport_type": "Strength",
-      "intensity": "RPE 7/10 (Submaximal Strength & Core)",
-      "workout_details": "Warm-up: 5 mins mobility. Main: Barbell Back Squat 4x6 (65-75kg), Romanian Deadlift 3x8 (60kg), Overhead Press 3x8 (35-40kg), Kettlebell Swings 3x15 (20kg), Sandbag Bear-Hug Carry 3x30m (70kg). Core: 3x45s Plank.",
-      "reason": "Provides sport-specific muscular torque and running durability without imposing high cardiovascular stress while HRV is depressed."
+      "intensity": "Moderate-Heavy (RPE 7/10)",
+      "workout_details": "Barbell Back Squat 3x6 (70% 1RM), Romanian Deadlifts 3x8, Weighted Planks 3x45 sec, Hanging Leg Raises 3x10.",
+      "reason": "Provides essential muscular support for cycling torque and running power while addressing core stability and foundational lower-body strength."
     },
     "priority_3": {
-      "session_title": "Easy Zone 2 Aerobic Run",
-      "sport_type": "Running",
-      "intensity": "Zone 2 (HR < 148 bpm, RPE 4-5/10)",
-      "workout_details": "40 to 45 minutes flat easy running. Maintain a relaxed cadence (170-175 spm) and keep heart rate strictly under 148 bpm. Finish with 4 x 15-second light strides focusing on form.",
-      "reason": "Alternative aerobic building option if running is preferred, structured to keep orthopedic and cardiac strain strictly under control."
+      "session_title": "Active Recovery Spin",
+      "sport_type": "Cycling",
+      "intensity": "Zone 1 (Recovery, <130W)",
+      "workout_details": "45 minutes indoor or outdoor spinning at a high cadence (90+ RPM) with zero resistance spikes.",
+      "reason": "Promotes active blood flow to flush any minor stiffness and adds light aerobic volume to support weekly frequency without adding training stress."
     }
   },
   "post_workout_recovery": {}

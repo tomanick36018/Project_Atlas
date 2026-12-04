@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 04:48:19.081843",
+  "generated": "2026-12-04 05:51:14.620237",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "Current fitness (CTL) is 8.6 with acute fatigue (ATL) at 10.7, resulting in a slightly negative TSB. Since no subjective recovery data or sleep scores were transmitted, we must rely strictly on the recent training block which shows a very low volume (3 sessions, 1.92 hours over the last 21 days). Today is a blank slate to rebuild consistency safely.",
-  "acute_status_assessment_3_weeks": "The 3-week window reflects an undertrained state with minimal stimulus (only 3 running sessions and 93 TSS accumulated over 21 days). The targeted CTL of 60 requires a methodical ramp rate of +1 to +2 per week, meaning we need to immediately establish a reliable routine without overreaching, balancing foundational Zone 2 work with controlled strength sessions.",
-  "sport_trend_assessment_6_months": "Looking across the 180-day sport trend, training has been highly sporadic with long gaps in consistency, leading to the current low CTL baseline of ~8.6. While previous isolated outdoor rides showed high peak loads (e.g., 200+ TSS), sustainable progress toward the 5km running and cycling power milestones demands strict adherence to the 70/30 pyramidal distribution and regular weekly frequency.",
-  "coach_verdict": "Focus on Priority 1 today: execute a foundational Zone 2 aerobic run to stimulate cardiovascular adaptation and build the base safely. Avoid high-intensity quality intervals today due to the overall lack of recent training consistency and missing recovery metrics.",
+  "daily_load_assessment": "TSB sits at -2.1 (CTL 8.6, ATL 10.7). With 48 hours of complete rest since December 1, immediate muscular fatigue is minimal. However, missing Garmin sleep and HRV data requires cautious load progression. You are rest-adapted but your current chronic baseline is fragile.",
+  "acute_status_assessment_3_weeks": "Acute training over the last 21 days is critically low: only 3 running sessions recorded totaling 1.92 hours and 93 TSB training load. Your acute adaptation rate is stagnant due to inconsistency. Re-establishing daily training volume is mandatory before forcing high acute fatigue.",
+  "sport_trend_assessment_6_months": "The 6-month macro trend indicates substantial detraining. CTL has declined from summer endurance peaks down to 8.6. To safely reach your target CTL of 60, we must adhere strictly to a +1.5 to +2.0 CTL weekly ramp rate built on a 70/30 pyramidal foundation.",
+  "coach_verdict": "Execute Priority 1 (Aerobic Base Rebuild Run). With CTL at 8.6 and zero acute volume over the past 3 days, jumping into high-stress Zone 5 intervals carries high injury risk. Establish aerobic consistency first to justify progression.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Aerobic Base Run",
+      "session_title": "Aerobic Base Rebuild Run",
       "sport_type": "Running",
-      "intensity": "Zone 2 (RPE 4-5/10, Heart Rate ~130-145 bpm)",
-      "workout_details": "10 min warm-up jog, 30 min steady Zone 2 running maintaining conversational pace, 5 min cool-down and light static stretching.",
-      "reason": "Directly targets the 70/30 pyramidal distribution rule by building the aerobic engine and running efficiency for your 5km goal without incurring excessive fatigue."
+      "intensity": "Zone 2 (HR 135-150 bpm / RPE 4-5/10)",
+      "workout_details": "10 min warm-up easy jog -> 45 min steady Zone 2 flat run (focus on cadence 170+ spm) -> 5 min walk cooldown. Total duration: 60 min.",
+      "reason": "Top priority to restart progressive overload safely, building your aerobic engine while strictly respecting the 70/30 pyramidal distribution rule."
     },
     "priority_2": {
-      "session_title": "Lower Body Torque & Core Strength",
+      "session_title": "Cycling Torque & Core Heavy Strength",
       "sport_type": "Strength",
-      "intensity": "Moderate-Heavy (RPE 7/10)",
-      "workout_details": "Barbell Back Squat 3x6 (70% 1RM), Romanian Deadlifts 3x8, Weighted Planks 3x45 sec, Hanging Leg Raises 3x10.",
-      "reason": "Provides essential muscular support for cycling torque and running power while addressing core stability and foundational lower-body strength."
+      "intensity": "Heavy Strength / RPE 7-8/10",
+      "workout_details": "Warm-up: 5 min mobility -> Barbell Back Squat 4x6 @ 75kg -> Romanian Deadlift 3x8 @ 70kg -> Overhead Press 3x8 @ 40kg -> Sandbag Carry 3x50m @ 70kg -> Kettlebell Core Twists 3x15. Cooldown stretch.",
+      "reason": "Provides key structural adaptations, leg torque for your cycling 20-min power, and upper body aesthetics without adding high systemic endurance fatigue."
     },
     "priority_3": {
-      "session_title": "Active Recovery Spin",
+      "session_title": "Sweet Spot Cycling Endurance Builder",
       "sport_type": "Cycling",
-      "intensity": "Zone 1 (Recovery, <130W)",
-      "workout_details": "45 minutes indoor or outdoor spinning at a high cadence (90+ RPM) with zero resistance spikes.",
-      "reason": "Promotes active blood flow to flush any minor stiffness and adds light aerobic volume to support weekly frequency without adding training stress."
+      "intensity": "Zone 3 / Sweet Spot (220-238W / RPE 7/10)",
+      "workout_details": "15 min Zone 2 warm-up -> 3 x 8 min @ 230W (89% FTP) with 3 min Zone 1 recovery between sets -> 15 min Zone 2 cooldown. Total duration: 55 min.",
+      "reason": "Controlled high-yield cycling workout targeting FTP/20-min power improvement while keeping fatigue accumulation within safe parameters."
     }
   },
   "post_workout_recovery": {}

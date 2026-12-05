@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04 05:51:14.620237",
+  "generated": "2026-12-05 14:09:29.888896",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "TSB sits at -2.1 (CTL 8.6, ATL 10.7). With 48 hours of complete rest since December 1, immediate muscular fatigue is minimal. However, missing Garmin sleep and HRV data requires cautious load progression. You are rest-adapted but your current chronic baseline is fragile.",
-  "acute_status_assessment_3_weeks": "Acute training over the last 21 days is critically low: only 3 running sessions recorded totaling 1.92 hours and 93 TSB training load. Your acute adaptation rate is stagnant due to inconsistency. Re-establishing daily training volume is mandatory before forcing high acute fatigue.",
-  "sport_trend_assessment_6_months": "The 6-month macro trend indicates substantial detraining. CTL has declined from summer endurance peaks down to 8.6. To safely reach your target CTL of 60, we must adhere strictly to a +1.5 to +2.0 CTL weekly ramp rate built on a 70/30 pyramidal foundation.",
-  "coach_verdict": "Execute Priority 1 (Aerobic Base Rebuild Run). With CTL at 8.6 and zero acute volume over the past 3 days, jumping into high-stress Zone 5 intervals carries high injury risk. Establish aerobic consistency first to justify progression.",
+  "daily_load_assessment": "Immediate fatigue is low due to 3 consecutive rest days (last activity Dec 1). Current TSB is neutral (-2.1), but HRV is depressed at 32 ms. While acute physical load is zero, autonomic recovery signals caution against max-effort VO2max intervals today.",
+  "acute_status_assessment_3_weeks": "Acute training volume is critically low with only 3 short running sessions totaling 1.92 hours and 93 TL over the past 21 days. Adaptation rate has stalled due to severe under-stimulation, making rapid volume spikes a high injury risk.",
+  "sport_trend_assessment_6_months": "Long-term fitness has collapsed from seasonal highs in spring/summer 2026 down to a CTL of 8.6. Rebuilding toward the target CTL of 60 requires strict adherence to progressive overload (+1 to +2 CTL/week) and establishing a consistent 70/30 aerobic base before adding high-density interval blocks.",
+  "coach_verdict": "Focus on Priority 1 (Zone 2 Aerobic Base Run). With a CTL of 8.6 and HRV at 32 ms, jumping straight into high-intensity quality intervals is irresponsible. Re-building your aerobic engine via Zone 2 is the top data-justified priority today.",
   "today_options": {
     "priority_1": {
-      "session_title": "Aerobic Base Rebuild Run",
+      "session_title": "Aerobic Engine Builder Run (Zone 2)",
       "sport_type": "Running",
-      "intensity": "Zone 2 (HR 135-150 bpm / RPE 4-5/10)",
-      "workout_details": "10 min warm-up easy jog -> 45 min steady Zone 2 flat run (focus on cadence 170+ spm) -> 5 min walk cooldown. Total duration: 60 min.",
-      "reason": "Top priority to restart progressive overload safely, building your aerobic engine while strictly respecting the 70/30 pyramidal distribution rule."
+      "intensity": "Zone 2 (HR 135-150 bpm / RPE 3-4/10)",
+      "workout_details": "10 min warm-up jog ramping to Zone 2; 35 min steady Zone 2 running (keep HR strictly below 150 bpm); 5 min cool-down walk.",
+      "reason": "Establishes consistent aerobic load to ramp CTL safely from 8.6 without overstressing an already depressed HRV (32 ms)."
     },
     "priority_2": {
-      "session_title": "Cycling Torque & Core Heavy Strength",
-      "sport_type": "Strength",
-      "intensity": "Heavy Strength / RPE 7-8/10",
-      "workout_details": "Warm-up: 5 min mobility -> Barbell Back Squat 4x6 @ 75kg -> Romanian Deadlift 3x8 @ 70kg -> Overhead Press 3x8 @ 40kg -> Sandbag Carry 3x50m @ 70kg -> Kettlebell Core Twists 3x15. Cooldown stretch.",
-      "reason": "Provides key structural adaptations, leg torque for your cycling 20-min power, and upper body aesthetics without adding high systemic endurance fatigue."
+      "session_title": "Cycling Torque & Base Endurance Ride",
+      "sport_type": "Cycling",
+      "intensity": "Zone 2 (145 - 175 W / RPE 4/10)",
+      "workout_details": "60 minutes continuous steady Zone 2 indoor or outdoor ride at cadence 85-95 RPM. Keep power strictly below 180 W.",
+      "reason": "Low-impact aerobic stimulus targeting 20-min power base capacity while sparing running joint impact after a rest period."
     },
     "priority_3": {
-      "session_title": "Sweet Spot Cycling Endurance Builder",
-      "sport_type": "Cycling",
-      "intensity": "Zone 3 / Sweet Spot (220-238W / RPE 7/10)",
-      "workout_details": "15 min Zone 2 warm-up -> 3 x 8 min @ 230W (89% FTP) with 3 min Zone 1 recovery between sets -> 15 min Zone 2 cooldown. Total duration: 55 min.",
-      "reason": "Controlled high-yield cycling workout targeting FTP/20-min power improvement while keeping fatigue accumulation within safe parameters."
+      "session_title": "Lower Body Torque & Core Strength Foundation",
+      "sport_type": "Strength",
+      "intensity": "RPE 7-8/10 (Moderate-Heavy Strength)",
+      "workout_details": "Barbell Back Squats: 4x6 @ 65-75kg; Romanian Deadlifts: 3x8 @ 60kg; Sandbag Carry (70kg): 4x30m; KB Core Windmills: 3x8/side (20kg KB); Planks: 3x60s.",
+      "reason": "Develops structural strength and core stability to support cycling torque and running economy while cardiovascular load remains low."
     }
   },
   "post_workout_recovery": {}

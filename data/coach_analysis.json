@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 16:49:18.428036",
+  "generated": "2026-12-08 16:30:07.885227",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "Today's recovery status is fully clear. With zero training load accumulated over the past six days, your acute fatigue (ATL 10.7) is negligible and your Form (TSB) is balanced (-2.1). Lacking fresh Garmin sleep/HRV metrics, we rely on your clean history: you are primed and ready for high-quality work to kickstart your progression.",
-  "acute_status_assessment_3_weeks": "Your 3-week acute window shows extreme under-utilization, totaling only 3 light running sessions (1.92 hours, 93 total TSS). Adaptation rate has stalled due to severe volume drops. To reach your target CTL of 60 safely from your current baseline of 8.6, we must establish consistent training habits and enforce a strict +1 to +2 weekly CTL ramp.",
-  "sport_trend_assessment_6_months": "The 6-month macro trend reveals a steep decline from strong spring/summer cycling blocks (peak sessions with loads >150-250 TSS) down to minimal activity in late autumn. Your base engine needs immediate, disciplined rebuilding via our Pyramidal 70/30 structure\u2014leveraging your low-intensity foundation to support high-intensity 5-min and 20-min power efforts.",
-  "coach_verdict": "You are fully rested and detrained; sitting around will not build a 60 CTL. Execute Priority 1 (Cycling VO2max/Threshold Intervals) today to reintroduce high-quality work safely, driving your 5-minute power goal while keeping structural impact low after your rest period.",
+  "daily_load_assessment": "Immediate training stress is minimal following 7 full days of complete rest since your last running session on December 1st (7.6 km, TL 40). Your TSB sits near zero with an ATL of 10.7 and CTL of 8.6. Recovery status is fresh, but your metabolic and neuromuscular system is cold after a week off.",
+  "acute_status_assessment_3_weeks": "Acute training load is critically low. Over the last 21 days, you have logged only 3 short running sessions (totaling under 2 hours and 93 training load). You are experiencing acute detraining, and your adaptation rate has stalled completely due to lack of consistent stimulus.",
+  "sport_trend_assessment_6_months": "The 180-day trend reveals a drastic decay in training volume and fitness. After peaking with sustained 100+ TL cycling blocks in April and July-August, consistency collapsed from September through November. Your CTL has dropped from mid-level fitness down to an unacceptable baseline of 8.6, far below your target CTL of 60.",
+  "coach_verdict": "We need to reboot your progressive overload immediately, but safely. Because your CTL is down to 8.6, jump-starting with extreme high intensity carries a high risk of injury. Priority 1 is a structured Zone 2 Aerobic Base Run to re-engage your cardiovascular system and restart your CTL ramp rate. Priority 2 is a dedicated Heavy Strength session to build torque for cycling and durability for running. Priority 3 is a controlled Sweet Spot cycling session if you prefer being on the bike.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Base + 5-min Threshold Cycling Power",
-      "sport_type": "Cycling",
-      "intensity": "Zone 2 (140-170W) & Zone 4 (245-258W)",
-      "workout_details": "15 min Z2 Warm-up (150W). Main Block: 3 x 5 minutes @ 95-100% FTP (245-258W) with 3 minutes easy spin (120W) recovery. Cool down 20 minutes in Z2 (160W). Total Duration: ~53 mins.",
-      "reason": "Top priority. Capitalizes on 6 days of rest to target your 5-minute cycling power milestone while remaining low-impact on joints and establishing your CTL build."
+      "session_title": "Aerobic Engine Re-Entry Run",
+      "sport_type": "Running",
+      "intensity": "Zone 2 (HR 135-150 bpm / RPE 4-5)",
+      "workout_details": "10-min warm-up walk/jog into 45-min continuous Zone 2 running, ending with 4x15-second relaxed strides on a flat surface to re-engage leg turnover.",
+      "reason": "Highest priority to safely restart your CTL ramp toward target 60 after 7 days of zero activity, minimizing musculoskeletal stress while building aerobic base."
     },
     "priority_2": {
-      "session_title": "5km Running Speed & Efficiency Intervals",
-      "sport_type": "Running",
-      "intensity": "Zone 4 / Threshold (HR 165-175 bpm, RPE 8/10)",
-      "workout_details": "12 min Easy Zone 2 jog warm-up. Main Set: 4 x 800m at 5km target pace with 2 minutes walking recovery. 10 min easy Z1/Z2 cool-down jog. Total Duration: ~40 mins.",
-      "reason": "Directly targets 5km running performance efficiency. Highly effective given current freshness, but secondary to cycling due to higher mechanical impact after rest."
+      "session_title": "Cycling & Running Foundation Strength",
+      "sport_type": "Strength",
+      "intensity": "Heavy / RPE 7-8",
+      "workout_details": "4x6 Barbell Back Squats @ 75% 1RM, 3x8 Romanian Deadlifts, 3x8 Overhead Barbell Press, 3x10 Dumbbell/Barbell Bicep Curls, 3x45s Sandbag Bear-Hug Plank Hold.",
+      "reason": "Exploits your high rest state to build structural stability, leg torque for FTP performance, and upper body aesthetics without taxing cardiovascular recovery."
     },
     "priority_3": {
-      "session_title": "Cycling Torque & Aesthetic Hypertrophy Strength",
-      "sport_type": "Strength",
-      "intensity": "RPE 7-8/10 (Heavy Compound & Upper Body Hypertrophy)",
-      "workout_details": "Barbell Back Squats: 4x6 (Torque development), Overhead Press: 3x8, Heavy Sandbag Carries: 3x40m (Core stability), Barbell Bicep Curls: 3x10, Planks: 3x60s.",
-      "reason": "Provides sport-specific leg strength to support pedal torque and upper-body hypertrophy while overall fatigue remains low."
+      "session_title": "Sweet Spot Power Builder",
+      "sport_type": "Cycling",
+      "intensity": "Zone 3 / Sweet Spot (220-240W, 88-93% FTP)",
+      "workout_details": "15-min Zone 2 warm-up, 3x8-min @ 230W (Sweet Spot) with 3-min Zone 1 recovery between sets, 10-min cool-down.",
+      "reason": "Provides sport-specific power stimulation for 20-min power goals while keeping aerobic strain manageable relative to your low acute baseline."
     }
   },
   "post_workout_recovery": {}

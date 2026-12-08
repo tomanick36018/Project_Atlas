@@ -1,6 +1,6 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-07 16:49:18*
+*Laatst bijgewerkt: 2026-12-08 16:30:07*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `8.6` / `60` (`14.3%` behaald)
@@ -13,37 +13,37 @@
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> You are fully rested and detrained; sitting around will not build a 60 CTL. Execute Priority 1 (Cycling VO2max/Threshold Intervals) today to reintroduce high-quality work safely, driving your 5-minute power goal while keeping structural impact low after your rest period.
+> We need to reboot your progressive overload immediately, but safely. Because your CTL is down to 8.6, jump-starting with extreme high intensity carries a high risk of injury. Priority 1 is a structured Zone 2 Aerobic Base Run to re-engage your cardiovascular system and restart your CTL ramp rate. Priority 2 is a dedicated Heavy Strength session to build torque for cycling and durability for running. Priority 3 is a controlled Sweet Spot cycling session if you prefer being on the bike.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Cycling - Zone 2 Base + 5-min Threshold Cycling Power
-* **Intensiteit:** `Zone 2 (140-170W) & Zone 4 (245-258W)`
-* **Workout details:** 15 min Z2 Warm-up (150W). Main Block: 3 x 5 minutes @ 95-100% FTP (245-258W) with 3 minutes easy spin (120W) recovery. Cool down 20 minutes in Z2 (160W). Total Duration: ~53 mins.
-* **Waarom:** *Top priority. Capitalizes on 6 days of rest to target your 5-minute cycling power milestone while remaining low-impact on joints and establishing your CTL build.*
+### 🥇 Prioriteit 1: Running - Aerobic Engine Re-Entry Run
+* **Intensiteit:** `Zone 2 (HR 135-150 bpm / RPE 4-5)`
+* **Workout details:** 10-min warm-up walk/jog into 45-min continuous Zone 2 running, ending with 4x15-second relaxed strides on a flat surface to re-engage leg turnover.
+* **Waarom:** *Highest priority to safely restart your CTL ramp toward target 60 after 7 days of zero activity, minimizing musculoskeletal stress while building aerobic base.*
 
-### 🥈 Prioriteit 2: Running - 5km Running Speed & Efficiency Intervals
-* **Intensiteit:** `Zone 4 / Threshold (HR 165-175 bpm, RPE 8/10)`
-* **Workout details:** 12 min Easy Zone 2 jog warm-up. Main Set: 4 x 800m at 5km target pace with 2 minutes walking recovery. 10 min easy Z1/Z2 cool-down jog. Total Duration: ~40 mins.
-* **Waarom:** *Directly targets 5km running performance efficiency. Highly effective given current freshness, but secondary to cycling due to higher mechanical impact after rest.*
+### 🥈 Prioriteit 2: Strength - Cycling & Running Foundation Strength
+* **Intensiteit:** `Heavy / RPE 7-8`
+* **Workout details:** 4x6 Barbell Back Squats @ 75% 1RM, 3x8 Romanian Deadlifts, 3x8 Overhead Barbell Press, 3x10 Dumbbell/Barbell Bicep Curls, 3x45s Sandbag Bear-Hug Plank Hold.
+* **Waarom:** *Exploits your high rest state to build structural stability, leg torque for FTP performance, and upper body aesthetics without taxing cardiovascular recovery.*
 
-### 🥉 Prioriteit 3: Strength - Cycling Torque & Aesthetic Hypertrophy Strength
-* **Intensiteit:** `RPE 7-8/10 (Heavy Compound & Upper Body Hypertrophy)`
-* **Workout details:** Barbell Back Squats: 4x6 (Torque development), Overhead Press: 3x8, Heavy Sandbag Carries: 3x40m (Core stability), Barbell Bicep Curls: 3x10, Planks: 3x60s.
-* **Waarom:** *Provides sport-specific leg strength to support pedal torque and upper-body hypertrophy while overall fatigue remains low.*
+### 🥉 Prioriteit 3: Cycling - Sweet Spot Power Builder
+* **Intensiteit:** `Zone 3 / Sweet Spot (220-240W, 88-93% FTP)`
+* **Workout details:** 15-min Zone 2 warm-up, 3x8-min @ 230W (Sweet Spot) with 3-min Zone 1 recovery between sets, 10-min cool-down.
+* **Waarom:** *Provides sport-specific power stimulation for 20-min power goals while keeping aerobic strain manageable relative to your low acute baseline.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Today's recovery status is fully clear. With zero training load accumulated over the past six days, your acute fatigue (ATL 10.7) is negligible and your Form (TSB) is balanced (-2.1). Lacking fresh Garmin sleep/HRV metrics, we rely on your clean history: you are primed and ready for high-quality work to kickstart your progression.
+Immediate training stress is minimal following 7 full days of complete rest since your last running session on December 1st (7.6 km, TL 40). Your TSB sits near zero with an ATL of 10.7 and CTL of 8.6. Recovery status is fresh, but your metabolic and neuromuscular system is cold after a week off.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Your 3-week acute window shows extreme under-utilization, totaling only 3 light running sessions (1.92 hours, 93 total TSS). Adaptation rate has stalled due to severe volume drops. To reach your target CTL of 60 safely from your current baseline of 8.6, we must establish consistent training habits and enforce a strict +1 to +2 weekly CTL ramp.
+Acute training load is critically low. Over the last 21 days, you have logged only 3 short running sessions (totaling under 2 hours and 93 training load). You are experiencing acute detraining, and your adaptation rate has stalled completely due to lack of consistent stimulus.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-The 6-month macro trend reveals a steep decline from strong spring/summer cycling blocks (peak sessions with loads >150-250 TSS) down to minimal activity in late autumn. Your base engine needs immediate, disciplined rebuilding via our Pyramidal 70/30 structure—leveraging your low-intensity foundation to support high-intensity 5-min and 20-min power efforts.
+The 180-day trend reveals a drastic decay in training volume and fitness. After peaking with sustained 100+ TL cycling blocks in April and July-August, consistency collapsed from September through November. Your CTL has dropped from mid-level fitness down to an unacceptable baseline of 8.6, far below your target CTL of 60.

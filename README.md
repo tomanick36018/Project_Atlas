@@ -1,6 +1,6 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-08 16:30:07*
+*Laatst bijgewerkt: 2026-12-09 18:47:12*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `8.6` / `60` (`14.3%` behaald)
@@ -13,37 +13,37 @@
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> We need to reboot your progressive overload immediately, but safely. Because your CTL is down to 8.6, jump-starting with extreme high intensity carries a high risk of injury. Priority 1 is a structured Zone 2 Aerobic Base Run to re-engage your cardiovascular system and restart your CTL ramp rate. Priority 2 is a dedicated Heavy Strength session to build torque for cycling and durability for running. Priority 3 is a controlled Sweet Spot cycling session if you prefer being on the bike.
+> Execute Priority 1 (Cycling Sweet Spot & Aerobic Base). Given your 8-day layoff and low acute volume, cycling provides high training load output without orthopedic impact on your joints. This immediately kickstarts your CTL ramp while keeping risk minimal.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Running - Aerobic Engine Re-Entry Run
-* **Intensiteit:** `Zone 2 (HR 135-150 bpm / RPE 4-5)`
-* **Workout details:** 10-min warm-up walk/jog into 45-min continuous Zone 2 running, ending with 4x15-second relaxed strides on a flat surface to re-engage leg turnover.
-* **Waarom:** *Highest priority to safely restart your CTL ramp toward target 60 after 7 days of zero activity, minimizing musculoskeletal stress while building aerobic base.*
+### 🥇 Prioriteit 1: Cycling - Cycling Sweet Spot & Aerobic Ramp
+* **Intensiteit:** `Zone 2 to Zone 3 (Sweet Spot: 227W - 237W / 88-92% FTP)`
+* **Workout details:** 60 mins total: 15 min Zone 2 Warmup (145-180W). Main Set: 3 x 7 mins @ Sweet Spot (227-237W) with 3 mins Zone 1 spin recovery between sets. Finish with 20 mins steady Zone 2 endurance (160-185W).
+* **Waarom:** *Best option to safely generate significant TSS (Training Stress Score) and elevate CTL without the muscle damage of a hard run after an 8-day break.*
 
-### 🥈 Prioriteit 2: Strength - Cycling & Running Foundation Strength
-* **Intensiteit:** `Heavy / RPE 7-8`
-* **Workout details:** 4x6 Barbell Back Squats @ 75% 1RM, 3x8 Romanian Deadlifts, 3x8 Overhead Barbell Press, 3x10 Dumbbell/Barbell Bicep Curls, 3x45s Sandbag Bear-Hug Plank Hold.
-* **Waarom:** *Exploits your high rest state to build structural stability, leg torque for FTP performance, and upper body aesthetics without taxing cardiovascular recovery.*
+### 🥈 Prioriteit 2: Running - 5K Controlled Pace Intervals
+* **Intensiteit:** `Zone 4 (Target 5K Pace / HR 170-180 bpm)`
+* **Workout details:** 45 mins total: 15 min Zone 2 Easy Run warmup. Main Set: 5 x 2 mins @ 5km race pace (RPE 8/10) with 90 secs easy walk/jog recovery. 10 min easy Zone 1 cool-down.
+* **Waarom:** *Directly targets your 5km running goal and interval quality while keeping total interval volume low enough to protect tendons after rest.*
 
-### 🥉 Prioriteit 3: Cycling - Sweet Spot Power Builder
-* **Intensiteit:** `Zone 3 / Sweet Spot (220-240W, 88-93% FTP)`
-* **Workout details:** 15-min Zone 2 warm-up, 3x8-min @ 230W (Sweet Spot) with 3-min Zone 1 recovery between sets, 10-min cool-down.
-* **Waarom:** *Provides sport-specific power stimulation for 20-min power goals while keeping aerobic strain manageable relative to your low acute baseline.*
+### 🥉 Prioriteit 3: Strength - Torque & Upper Body Aesthetics Strength
+* **Intensiteit:** `RPE 7-8/10 (Heavy & Controlled)`
+* **Workout details:** 45 mins: 1. Barbell Back Squat: 4x6 (Torque for cycling). 2. Overhead Press: 3x8 (Shoulder stability/aesthetics). 3. Barbell Bench Press: 3x8. 4. Sandbag Carry: 3x45 sec holds (Core/stability). 5. KB Bicep/Core superset: 3x12.
+* **Waarom:** *Builds leg torque for cycling power and reinforces core/upper body posture without placing metabolic stress on the cardiovascular engine.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate training stress is minimal following 7 full days of complete rest since your last running session on December 1st (7.6 km, TL 40). Your TSB sits near zero with an ATL of 10.7 and CTL of 8.6. Recovery status is fresh, but your metabolic and neuromuscular system is cold after a week off.
+Current CTL is 8.6 with an ATL of 10.7 (TSB -2.1). You have had 8 complete rest days since your last recorded running session on Dec 1. Systemic fatigue is zero and muscle readiness is high, but your immediate cardiovascular stimulus is dead flat. Today is an ideal launchpad to initiate your CTL progression, but load must be controlled to prevent acute strain.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Acute training load is critically low. Over the last 21 days, you have logged only 3 short running sessions (totaling under 2 hours and 93 training load). You are experiencing acute detraining, and your adaptation rate has stalled completely due to lack of consistent stimulus.
+Over the past 21 days, training volume has been dangerously sparse with only 3 short running sessions logged (total 1.92 hours, load 93). Your acute training load is extremely low, meaning your body is currently unaccustomed to sustained high work rates. We must re-introduce consistent training load immediately to stop further fitness decay.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-The 180-day trend reveals a drastic decay in training volume and fitness. After peaking with sustained 100+ TL cycling blocks in April and July-August, consistency collapsed from September through November. Your CTL has dropped from mid-level fitness down to an unacceptable baseline of 8.6, far below your target CTL of 60.
+Looking back 180 days, you demonstrated strong endurance work in spring and summer with single-ride training loads reaching 150-250+. However, a massive volume drop in late autumn has collapsed your CTL from peak levels down to 8.6. Reaching your target CTL of 60 requires a strict, progressive weekly ramp (+1 to +2 CTL/week) grounded in a 70/30 pyramidal distribution.

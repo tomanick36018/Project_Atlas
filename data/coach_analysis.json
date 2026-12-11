@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 20:44:08.813521",
+  "generated": "2026-12-11 21:51:48.842084",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "Immediate training stress is currently negligible, with zero load accumulated over the last 9 days following a 40 TSS run on December 1st. Current CTL sits at a decayed 8.6 with an ATL of 10.7 (TSB -2.1). Resting HR is steady at 58 bpm. While missing Garmin sleep and HRV metrics demand cautious autoregulation, you are fully fresh and physically clear to restart training stress today.",
-  "acute_status_assessment_3_weeks": "The past 21 days show extreme acute detraining. You have completed only 3 short running sessions totaling 1.92 hours, 18.6 km, and 93 TSS. Your adaptation rate has completely stalled due to lack of consistency. Accumulating acute volume through low-intensity aerobic base building is mandatory before introducing high-volume quality sessions.",
-  "sport_trend_assessment_6_months": "Looking at the 180-day macro trend, your training load peaked heavily between April and August 2026 with 100+ km rides and TSS outputs exceeding 200, followed by a severe taper into autumn. CTL has plummeted from high aerobic fitness down to 8.6. Your long-term goal of CTL 60 requires a methodical, progressive rebuild at a safe ramp rate of +1 to +2 CTL per week. Your high prior engine proves capacity, but consistency must be re-established.",
-  "coach_verdict": "Priority 1 (Zone 2 Endurance Cycling) is your absolute imperative today. Given your 9-day break and decayed CTL, firing straight into intense VO2max intervals would risk biomechanical strain. Re-ignite your aerobic engine with low-impact Zone 2 cycling work to start building towards your CTL target of 60 safely.",
+  "daily_load_assessment": "Immediate fatigue is practically zero (ATL 10.7, TSB near neutral/slightly positive relative to current low baseline), following 10 full rest days since December 1st. With no Garmin HRV or sleep metrics logged today, we treat your system as fully rested but currently unadapted to high acute loads.",
+  "acute_status_assessment_3_weeks": "Over the past 21 days, you have accumulated only 3 short running sessions total (93 TSS, 1.92 hours). This extreme under-stimulation has caused your acute training stress to drop, leaving you with minimal momentum. To safely target a CTL of 60, we must immediately re-establish daily training consistency without over-stressing your connective tissue.",
+  "sport_trend_assessment_6_months": "Your 180-day trend reveals periodic high-volume summer cycling blocks followed by severe autumn consistency drops, causing CTL to collapse to 8.6. To reach your long-term goals (5km run speed, 5-min/20-min cycling power, and target CTL 60), we must break this boom-and-bust cycle by strictly enforcing the 70/30 pyramidal training rule, anchoring your workload in steady Zone 2 base volume.",
+  "coach_verdict": "You are fully rested but deconditioned. Today's primary focus is to kickstart your CTL rebuild with a structured Zone 2 Aerobic Run supplemented with neuromuscular strides (Priority 1). This safely stimulates cardiovascular adaptation and running mechanics while keeping acute fatigue controlled.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Base Rebuild & Aerobic Ignition",
-      "sport_type": "Cycling",
-      "intensity": "Zone 2 (145-175W, HR 125-145 bpm / RPE 3-4)",
-      "workout_details": "Warm-up: 10 mins ramping from 120W to 150W. Main Set: 60 mins steady Zone 2 at 160W (cadence 85-95 rpm). Cool-down: 5 mins spin down under 120W. Total time: 75 mins.",
-      "reason": "Top priority to safely kickstart your CTL accumulation without high musculoskeletal risk after a 9-day layoff. Low-impact aerobic work fits the 70% pyramidal foundation."
+      "session_title": "Zone 2 Aerobic Base Run + Neuromuscular Strides",
+      "sport_type": "Running",
+      "intensity": "Zone 2 (HR 135-152 bpm / RPE 4-5) with Zone 5 Strides",
+      "workout_details": "Warm-up: 10 mins easy jog + mobility drills. Main Block: 35 mins continuous Zone 2 running at steady cadence (170-175 spm). Finish with: 5x100m strides (near max sprint velocity focusing on high turnover and form, 60s walk recovery between). Cool-down: 5 mins walk.",
+      "reason": "Highest priority to restart your running frequency safely after 10 rest days. Builds aerobic baseline while strides recruit fast-twitch fibers without accumulating heavy metabolic fatigue."
     },
     "priority_2": {
-      "session_title": "Torque & Foundation Full-Body Strength",
-      "sport_type": "Strength",
-      "intensity": "RPE 7-8 / Moderate Heavy Strength",
-      "workout_details": "1. Barbell Back Squat: 4x6 @ 75kg. 2. Romanian Deadlift: 3x8 @ 70kg. 3. Barbell Bench Press: 3x8 @ 65kg. 4. Sandbag Bear-Hug Carry: 3x40m (70kg). 5. Hanging Leg Raises: 3x12.",
-      "reason": "Provides sport-specific force production for cycling torque and running power without imposing high cardiovascular fatigue, serving as a solid alternative to rebuild structural integrity."
+      "session_title": "Cycling Sweet Spot Base & Cadence Intervals",
+      "sport_type": "Cycling",
+      "intensity": "Zone 2 to Zone 4 (Sweet Spot @ 220-240W / RPE 7)",
+      "workout_details": "Warm-up: 15 mins progressive ramp up to FTP 75%. Main Set: 3 x 8 mins @ 88-92% FTP (227-237W) with 3 mins Zone 1 recovery between sets. Cadence target: 90-95 RPM. Cool-down: 10 mins Zone 1 easy spinning.",
+      "reason": "Excellent indoor/outdoor cycling session to rebuild 20-min power base and increase training load (TSS ~55) while keeping joint impact lower than running."
     },
     "priority_3": {
-      "session_title": "Aerobic Base Run with Neuromuscular Strides",
-      "sport_type": "Running",
-      "intensity": "Zone 2 (Pace 5:30-5:50 min/km, HR < 148 bpm) + Zone 5 Strides",
-      "workout_details": "10 mins easy warm-up jog. 30 mins steady Zone 2 running. 5x20-second relaxed fast strides (focus on quick leg turnover, 90s walk recovery). 5 mins cool-down walk/jog.",
-      "reason": "Secondary aerobic option for 5km run specificity. Keeps intensity capped at Zone 2 while neuromuscular strides maintain leg speed without driving acute fatigue too high."
+      "session_title": "Posterior Chain Heavy Strength & Aesthetic Upper Body",
+      "sport_type": "Strength",
+      "intensity": "Heavy Strength (RPE 8) & Hypertrophy (RPE 7-8)",
+      "workout_details": "Warm-up: 10 mins dynamic warm-up & core activation. Main Lift: Barbell Squat 4x5 @ 75-80% 1RM. Accessory A: Barbell Romanian Deadlift 3x8. Accessory B: Overhead Press 4x6 paired with Barbell Bent-over Rows 4x8. Aesthetics/Core: Sandbag Bear-hug Carries 3x45s + Bicep Curls 3x10.",
+      "reason": "Solid alternative if weather or scheduling prevents outdoor endurance work. Strengthens leg torque for cycling power and reinforces durable running mechanics."
     }
   },
   "post_workout_recovery": {}

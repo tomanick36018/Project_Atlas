@@ -1,6 +1,6 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-11 21:51:48*
+*Laatst bijgewerkt: 2026-12-12 20:33:33*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `8.6` / `60` (`14.3%` behaald)
@@ -13,37 +13,37 @@
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> You are fully rested but deconditioned. Today's primary focus is to kickstart your CTL rebuild with a structured Zone 2 Aerobic Run supplemented with neuromuscular strides (Priority 1). This safely stimulates cardiovascular adaptation and running mechanics while keeping acute fatigue controlled.
+> Priority 1 (Zone 2 Aerobic Base Run) is the mandatory choice today. After an 11-day gap, high-intensity intervals present an unnecessary injury risk. Re-engage your aerobic engine cleanly at low intensity before introducing Zone 4/5 quality sessions later this week.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Running - Zone 2 Aerobic Base Run + Neuromuscular Strides
-* **Intensiteit:** `Zone 2 (HR 135-152 bpm / RPE 4-5) with Zone 5 Strides`
-* **Workout details:** Warm-up: 10 mins easy jog + mobility drills. Main Block: 35 mins continuous Zone 2 running at steady cadence (170-175 spm). Finish with: 5x100m strides (near max sprint velocity focusing on high turnover and form, 60s walk recovery between). Cool-down: 5 mins walk.
-* **Waarom:** *Highest priority to restart your running frequency safely after 10 rest days. Builds aerobic baseline while strides recruit fast-twitch fibers without accumulating heavy metabolic fatigue.*
+### 🥇 Prioriteit 1: Running - Zone 2 Foundation Re-Entry Run
+* **Intensiteit:** `Zone 2 (HR 130-145 bpm / RPE 4-5/10)`
+* **Workout details:** 10 min warm-up jog ramping to Zone 2; 35 min steady Zone 2 flat pavement running focusing on quick leg turnover (cadence 170-175 spm); 5 min cool-down walk.
+* **Waarom:** *Safely reintroduces impact load and cardiovascular stimulus without excessive neuromuscular fatigue after 11 days off.*
 
-### 🥈 Prioriteit 2: Cycling - Cycling Sweet Spot Base & Cadence Intervals
-* **Intensiteit:** `Zone 2 to Zone 4 (Sweet Spot @ 220-240W / RPE 7)`
-* **Workout details:** Warm-up: 15 mins progressive ramp up to FTP 75%. Main Set: 3 x 8 mins @ 88-92% FTP (227-237W) with 3 mins Zone 1 recovery between sets. Cadence target: 90-95 RPM. Cool-down: 10 mins Zone 1 easy spinning.
-* **Waarom:** *Excellent indoor/outdoor cycling session to rebuild 20-min power base and increase training load (TSS ~55) while keeping joint impact lower than running.*
+### 🥈 Prioriteit 2: Cycling - Aerobic Base & Sweet Spot Touch Cycling
+* **Intensiteit:** `Zone 2 to Sweet Spot (88-92% FTP / 227-237W)`
+* **Workout details:** 15 min Zone 2 warm-up; 2 x 8 min @ Sweet Spot (230W, 90 rpm) with 4 min Zone 1 recovery; 20 min Zone 2 aerobic flush; 5 min spin cool-down.
+* **Waarom:** *Provides low-impact aerobic load and builds cycling threshold endurance (20-min power goal) while keeping fatigue well within recovery capacity.*
 
-### 🥉 Prioriteit 3: Strength - Posterior Chain Heavy Strength & Aesthetic Upper Body
-* **Intensiteit:** `Heavy Strength (RPE 8) & Hypertrophy (RPE 7-8)`
-* **Workout details:** Warm-up: 10 mins dynamic warm-up & core activation. Main Lift: Barbell Squat 4x5 @ 75-80% 1RM. Accessory A: Barbell Romanian Deadlift 3x8. Accessory B: Overhead Press 4x6 paired with Barbell Bent-over Rows 4x8. Aesthetics/Core: Sandbag Bear-hug Carries 3x45s + Bicep Curls 3x10.
-* **Waarom:** *Solid alternative if weather or scheduling prevents outdoor endurance work. Strengthens leg torque for cycling power and reinforces durable running mechanics.*
+### 🥉 Prioriteit 3: Strength - Postural Strength & Torqued Drive Gym Session
+* **Intensiteit:** `Moderate Strength / RPE 7-8/10`
+* **Workout details:** Barbell Back Squat: 3x8 @ 70kg; Overhead Press: 3x8 @ 40kg; Romanian Deadlift: 3x10 @ 60kg; Sandbag Core Carry: 3x45 sec; Bicep Barbell Curls: 3x10.
+* **Waarom:** *Strengthens hip extension for cycling torque and upper body aesthetics without compromising cardio recovery for upcoming quality runs.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate fatigue is practically zero (ATL 10.7, TSB near neutral/slightly positive relative to current low baseline), following 10 full rest days since December 1st. With no Garmin HRV or sleep metrics logged today, we treat your system as fully rested but currently unadapted to high acute loads.
+Immediate recovery status is fully restored following 11 consecutive rest days without logged training stress (ATL 10.7, CTL 8.6, TSB approx -2.1). While freshness is high, acute muscular readiness for high-impact running stress must be managed carefully to prevent injury during re-entry.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Over the past 21 days, you have accumulated only 3 short running sessions total (93 TSS, 1.92 hours). This extreme under-stimulation has caused your acute training stress to drop, leaving you with minimal momentum. To safely target a CTL of 60, we must immediately re-establish daily training consistency without over-stressing your connective tissue.
+Acute training volume across the past 21 days is critically low, totaling only 3 running sessions (1.92 hours, 93 TSS). Adaptations have stalled due to inconsistent stimulus. Focus must immediately shift toward rebuilding daily habituation and establishing structured aerobic momentum.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Your 180-day trend reveals periodic high-volume summer cycling blocks followed by severe autumn consistency drops, causing CTL to collapse to 8.6. To reach your long-term goals (5km run speed, 5-min/20-min cycling power, and target CTL 60), we must break this boom-and-bust cycle by strictly enforcing the 70/30 pyramidal training rule, anchoring your workload in steady Zone 2 base volume.
+Long-term trends reflect significant detraining from high summer cycling peaks down to a baseline CTL of 8.6. Reaching your target CTL of 60 requires a disciplined, progressive build capping weekly ramp rates at +1 to +2 CTL points. Adhering to the 70/30 pyramidal model is vital to support long-term durability.

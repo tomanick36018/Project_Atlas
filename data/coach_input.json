@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 21:51:36.109409",
+  "generated": "2026-12-12 20:33:22.863823",
   "profile_config": {
     "athlete": {
       "sports": [
@@ -3429,7 +3429,7 @@
     }
   },
   "performance_trends": {
-    "generated": "2026-12-11 21:51:36.078024",
+    "generated": "2026-12-12 20:33:22.821333",
     "cycling": {
       "rides_last_180_days": 18,
       "best_ftp": 246,

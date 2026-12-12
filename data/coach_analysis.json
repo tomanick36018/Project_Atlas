@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 21:51:48.842084",
+  "generated": "2026-12-12 20:33:33.729509",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 10.7,
     "Form_TSB": -2.1
   },
-  "daily_load_assessment": "Immediate fatigue is practically zero (ATL 10.7, TSB near neutral/slightly positive relative to current low baseline), following 10 full rest days since December 1st. With no Garmin HRV or sleep metrics logged today, we treat your system as fully rested but currently unadapted to high acute loads.",
-  "acute_status_assessment_3_weeks": "Over the past 21 days, you have accumulated only 3 short running sessions total (93 TSS, 1.92 hours). This extreme under-stimulation has caused your acute training stress to drop, leaving you with minimal momentum. To safely target a CTL of 60, we must immediately re-establish daily training consistency without over-stressing your connective tissue.",
-  "sport_trend_assessment_6_months": "Your 180-day trend reveals periodic high-volume summer cycling blocks followed by severe autumn consistency drops, causing CTL to collapse to 8.6. To reach your long-term goals (5km run speed, 5-min/20-min cycling power, and target CTL 60), we must break this boom-and-bust cycle by strictly enforcing the 70/30 pyramidal training rule, anchoring your workload in steady Zone 2 base volume.",
-  "coach_verdict": "You are fully rested but deconditioned. Today's primary focus is to kickstart your CTL rebuild with a structured Zone 2 Aerobic Run supplemented with neuromuscular strides (Priority 1). This safely stimulates cardiovascular adaptation and running mechanics while keeping acute fatigue controlled.",
+  "daily_load_assessment": "Immediate recovery status is fully restored following 11 consecutive rest days without logged training stress (ATL 10.7, CTL 8.6, TSB approx -2.1). While freshness is high, acute muscular readiness for high-impact running stress must be managed carefully to prevent injury during re-entry.",
+  "acute_status_assessment_3_weeks": "Acute training volume across the past 21 days is critically low, totaling only 3 running sessions (1.92 hours, 93 TSS). Adaptations have stalled due to inconsistent stimulus. Focus must immediately shift toward rebuilding daily habituation and establishing structured aerobic momentum.",
+  "sport_trend_assessment_6_months": "Long-term trends reflect significant detraining from high summer cycling peaks down to a baseline CTL of 8.6. Reaching your target CTL of 60 requires a disciplined, progressive build capping weekly ramp rates at +1 to +2 CTL points. Adhering to the 70/30 pyramidal model is vital to support long-term durability.",
+  "coach_verdict": "Priority 1 (Zone 2 Aerobic Base Run) is the mandatory choice today. After an 11-day gap, high-intensity intervals present an unnecessary injury risk. Re-engage your aerobic engine cleanly at low intensity before introducing Zone 4/5 quality sessions later this week.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Aerobic Base Run + Neuromuscular Strides",
+      "session_title": "Zone 2 Foundation Re-Entry Run",
       "sport_type": "Running",
-      "intensity": "Zone 2 (HR 135-152 bpm / RPE 4-5) with Zone 5 Strides",
-      "workout_details": "Warm-up: 10 mins easy jog + mobility drills. Main Block: 35 mins continuous Zone 2 running at steady cadence (170-175 spm). Finish with: 5x100m strides (near max sprint velocity focusing on high turnover and form, 60s walk recovery between). Cool-down: 5 mins walk.",
-      "reason": "Highest priority to restart your running frequency safely after 10 rest days. Builds aerobic baseline while strides recruit fast-twitch fibers without accumulating heavy metabolic fatigue."
+      "intensity": "Zone 2 (HR 130-145 bpm / RPE 4-5/10)",
+      "workout_details": "10 min warm-up jog ramping to Zone 2; 35 min steady Zone 2 flat pavement running focusing on quick leg turnover (cadence 170-175 spm); 5 min cool-down walk.",
+      "reason": "Safely reintroduces impact load and cardiovascular stimulus without excessive neuromuscular fatigue after 11 days off."
     },
     "priority_2": {
-      "session_title": "Cycling Sweet Spot Base & Cadence Intervals",
+      "session_title": "Aerobic Base & Sweet Spot Touch Cycling",
       "sport_type": "Cycling",
-      "intensity": "Zone 2 to Zone 4 (Sweet Spot @ 220-240W / RPE 7)",
-      "workout_details": "Warm-up: 15 mins progressive ramp up to FTP 75%. Main Set: 3 x 8 mins @ 88-92% FTP (227-237W) with 3 mins Zone 1 recovery between sets. Cadence target: 90-95 RPM. Cool-down: 10 mins Zone 1 easy spinning.",
-      "reason": "Excellent indoor/outdoor cycling session to rebuild 20-min power base and increase training load (TSS ~55) while keeping joint impact lower than running."
+      "intensity": "Zone 2 to Sweet Spot (88-92% FTP / 227-237W)",
+      "workout_details": "15 min Zone 2 warm-up; 2 x 8 min @ Sweet Spot (230W, 90 rpm) with 4 min Zone 1 recovery; 20 min Zone 2 aerobic flush; 5 min spin cool-down.",
+      "reason": "Provides low-impact aerobic load and builds cycling threshold endurance (20-min power goal) while keeping fatigue well within recovery capacity."
     },
     "priority_3": {
-      "session_title": "Posterior Chain Heavy Strength & Aesthetic Upper Body",
+      "session_title": "Postural Strength & Torqued Drive Gym Session",
       "sport_type": "Strength",
-      "intensity": "Heavy Strength (RPE 8) & Hypertrophy (RPE 7-8)",
-      "workout_details": "Warm-up: 10 mins dynamic warm-up & core activation. Main Lift: Barbell Squat 4x5 @ 75-80% 1RM. Accessory A: Barbell Romanian Deadlift 3x8. Accessory B: Overhead Press 4x6 paired with Barbell Bent-over Rows 4x8. Aesthetics/Core: Sandbag Bear-hug Carries 3x45s + Bicep Curls 3x10.",
-      "reason": "Solid alternative if weather or scheduling prevents outdoor endurance work. Strengthens leg torque for cycling power and reinforces durable running mechanics."
+      "intensity": "Moderate Strength / RPE 7-8/10",
+      "workout_details": "Barbell Back Squat: 3x8 @ 70kg; Overhead Press: 3x8 @ 40kg; Romanian Deadlift: 3x10 @ 60kg; Sandbag Core Carry: 3x45 sec; Bicep Barbell Curls: 3x10.",
+      "reason": "Strengthens hip extension for cycling torque and upper body aesthetics without compromising cardio recovery for upcoming quality runs."
     }
   },
   "post_workout_recovery": {}

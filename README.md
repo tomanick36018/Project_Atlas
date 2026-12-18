@@ -1,6 +1,6 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-17 11:34:02*
+*Laatst bijgewerkt: 2026-12-18 11:09:46*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `8.6` / `60` (`14.3%` behaald)
@@ -13,37 +13,37 @@
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> There are no excuses for 16 days of complete idleness. Your CTL has dropped to 8.59. Today is about restarting momentum safely under strict pyramidal principles. Execute Priority 1 (Zone 2 Base Run) to rebuild aerobic engine baseline and tissue tolerance. High-intensity work is unearned until volume consistency is re-established.
+> Priority 1 (Zone 2 Endurance Cycling) is strongly recommended. Coming off a 17-day gap, high-impact running or intense VO2max intervals pose an unnecessary injury and fatigue risk. A structured non-impact Zone 2 ride safely restarts your CTL progression while respecting the 70/30 pyramidal foundation.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Running - Zone 2 Aerobic Foundation Run + Strides
-* **Intensiteit:** `Zone 2 (135-152 bpm / RPE 4-5)`
-* **Workout details:** 10 min warm-up jog; 35 min continuous steady Zone 2 run; 4 x 15-second fast strides on flat grass with 45-second walk recovery; 5 min cool-down walk.
-* **Waarom:** *Highest priority to safely restart your aerobic engine and ramp up CTL without triggering excessive fatigue or injury after a 16-day lay-off.*
+### 🥇 Prioriteit 1: Cycling - Aerobic Base Builder Ride
+* **Intensiteit:** `Zone 2 (145 - 170 Watts / HR 125-145 bpm)`
+* **Workout details:** 10 min warm-up ramping to 150W; 50 min steady Zone 2 @ 85-95 RPM (155-165W); 5 min cool-down. Total duration: 65 minutes.
+* **Waarom:** *Re-initiates training load without run-impact stress after a 17-day layoff, optimizing aerobic engine reactivation toward the target CTL of 60.*
 
-### 🥈 Prioriteit 2: Cycling - Cycling Sweet Spot FTP & Torque Base
-* **Intensiteit:** `Zone 3 / Sweet Spot (88-93% FTP, 227-240W, cadence 85-90 RPM)`
-* **Workout details:** 15 min Zone 2 warm-up; 3 x 8 min @ 230W with 3 min Zone 1 recovery; 10 min cool-down @ 135W.
-* **Waarom:** *Directly targets your 20-min cycling power goal while building high-yield training load (TSS) at an manageable physiological cost.*
+### 🥈 Prioriteit 2: Running - Easy Aerobic Run & Core Stability
+* **Intensiteit:** `Zone 2 Easy (Pace ~5:45-6:15 min/km / HR <150 bpm)`
+* **Workout details:** 35 min easy Z2 running on flat terrain + 15 min Core Gym Work (Planks 3x60s, Sandbag Carries 3x40m, Hanging Leg Raises 3x12).
+* **Waarom:** *Maintains running leg spring and trunk stiffness for 5km goals while capping mechanical stress at a safe level.*
 
-### 🥉 Prioriteit 3: Strength - Foundational Strength & Power-Torque Load
-* **Intensiteit:** `RPE 7-8 / Submaximal Heavy Strength`
-* **Workout details:** Barbell Back Squats: 4 x 6 reps @ 75kg; Overhead Press: 3 x 8 reps @ 40kg; Sandbag Reverse Lunges: 3 x 10 reps per leg (70kg bag or KB); Barbell Bicep Curls super-setted with Ab Wheel: 3 x 12 reps.
-* **Waarom:** *Reinforces leg torque capability for cycling power, running structural durability, and core stability, serving as an effective alternative load builder.*
+### 🥉 Prioriteit 3: Strength - Cycling Torque & Upper Body Aesthetics Gym Session
+* **Intensiteit:** `RPE 7-8 / Submaximal Strength`
+* **Workout details:** Barbell Back Squats 4x6 @ 65-70% 1RM, Overhead Press 3x8, Barbell Bench Press 3x8, Dumbbell/Barbell Bicep Curls 3x12, Sandbag Bear Hug Carries 3x50m.
+* **Waarom:** *Builds torque for 5-min/20-min cycling power and supports aesthetic goals while providing a low-cardiovascular strain alternative.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate daily load is 0, with zero workouts logged over the past 16 days. Your acute Form (TSB) sits near neutral (-2.09), but your system is in a state of severe acute detraining due to extended inactivity.
+Immediate acute load is minimal (ATL ~10.7, TSB -2.1), but there has been a complete 17-day training drought since December 1st. With no Garmin HRV or sleep metrics reported, the primary objective today is re-establishing baseline neuromuscular and cardiovascular stimulus without creating excessive muscle damage.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-In the past 21 days, you logged only 3 running sessions totaling 1.92 hours and 93 TSS. Your adaptation rate has completely stalled, and your Acute Training Load (ATL) of 10.7 reflects a drastic reduction in volume. We must systematically re-engage training stress without risking tendon or muscular breakdown.
+Acute training status over the last 21 days shows severe volume decay (only 3 logged sessions in late November/early December, totaling 93 load). Adaptation rate is currently stagnant, and fatigue accumulation is virtually non-existent, leaving the aerobic engine primed but vulnerable to abrupt spikes in intensity.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Your 180-day macro trend shows significant decaying from summer peaks down to a critical low CTL of 8.59. To reach your target CTL of 60, we need a consistent weekly ramp rate of +1 to +2 CTL. Applying the 70/30 Pyramidal rule is essential now: 70% of volume must consist of low-intensity aerobic engine building and strength foundation before aggressive high-intensity blocks are reintroduced.
+Long-term trend reflects a drastic CTL regression from summer peaks (where single-day loads reached 200+) down to a current CTL of 8.6. Reaching the target CTL of 60 requires a strict, progressive base ramp (+1 to +2 CTL per week). High-intensity quality sessions must be earned through consistent Zone 2 adherence.

@@ -1,14 +1,14 @@
 {
   "current_block": {
     "period_days": 21,
-    "start": "2026-11-11",
-    "end": "2026-12-01",
-    "sessions": 3,
-    "hours": 1.92,
-    "training_load": 93,
-    "running_sessions": 3,
+    "start": "2026-11-30",
+    "end": "2026-12-20",
+    "sessions": 6,
+    "hours": 3.74,
+    "training_load": 178,
+    "running_sessions": 5,
     "cycling_sessions": 0,
     "ebike_sessions": 0,
-    "quality_sessions": 0
+    "quality_sessions": 1
   }
 }

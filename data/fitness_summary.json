@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 10:42:07.990496",
+  "generated": "2026-12-21 12:50:17.999602",
   "athlete": {
     "sports": [
       "cycling",
@@ -10,15 +10,15 @@
   },
   "training_block_21_days": {
     "total": {
-      "sessions": 2,
-      "hours": 1.4,
-      "training_load": 63
+      "sessions": 5,
+      "hours": 3.1,
+      "training_load": 155
     },
     "running": {
-      "sessions": 2,
-      "hours": 1.4,
-      "distance_km": 12.8,
-      "average_hr": 153.0
+      "sessions": 4,
+      "hours": 2.3,
+      "distance_km": 24.6,
+      "average_hr": 167.0
     },
     "cycling_performance": {
       "sessions": 0,
@@ -35,13 +35,13 @@
       "average_hr": null
     },
     "quality_sessions": {
-      "count": 0
+      "count": 3
     }
   },
   "current_state": {
-    "CTL": 8.594338,
-    "ATL": 10.685958,
-    "resting_hr": 58,
+    "CTL": 7.408186,
+    "ATL": 8.049926,
+    "resting_hr": 52,
     "weight": 73.0
   }
 }

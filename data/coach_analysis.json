@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 12:50:36.817232",
+  "generated": "2026-12-22 12:33:17.401736",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 8.0,
     "Form_TSB": -0.6
   },
-  "daily_load_assessment": "Today is a fresh day with no immediate training stress registered yet. Your resting heart rate is 52 bpm and your HRV is stable at 46 ms, indicating an acceptable baseline recovery status, though sleep data is absent. Since TSB is hovering near neutral (around -0.6), your body is fully primed to accept training load without excessive residual fatigue.",
-  "acute_status_assessment_3_weeks": "Over the last 21 days, your training block shows extreme under-utilization with only 6 sessions, 3.74 total hours, and a meager training load of 178. Your acute training load (ATL) is 8.0 and chronic training load (CTL) is sitting at 7.4. This is far below your target CTL of 60. You are currently in a severe detraining or stagnant state. Volume and consistency must scale up drastically to safely bridge the gap to your milestones.",
-  "sport_trend_assessment_6_months": "Looking across the 180-day macro horizon, your training consistency has been sporadic, heavily favoring low-volume running blocks and occasional cycling. Your current fitness of ~7.4 CTL is a fraction of what is required to support your 5km running and 5-min/20-min cycling power goals. The ramp rate is practically flat, requiring a disciplined, structured approach to build aerobic base and progressive overload safely.",
-  "coach_verdict": "Execute Priority 1 today. Your 3-week and 6-month horizons reveal a critical deficit in training volume and a stagnant fitness state (CTL 7.4). With a neutral TSB and an HRV of 46 ms, you have no excuse to skip high-value work. Prioritize a foundational Zone 2 aerobic running session to stimulate metabolic adaptations and immediately address your severe lack of volume.",
+  "daily_load_assessment": "Today's recovery status presents critical caution flags: your HRV is suppressed at 28 ms, indicating heightened autonomic nervous system stress or under-recovery, even in the absence of a sleep score. With a low current CTL of ~7.4 and ATL of ~8.0, your immediate training stress is low, but your system is not primed for high-intensity efforts. The priority today is managing fatigue and avoiding high-stress quality sessions.",
+  "acute_status_assessment_3_weeks": "Over the past 21 days (acute training block), you have logged just 6 sessions totaling 3.74 hours and a meager training load of 178. This consists almost entirely of low-volume running (5 sessions) with zero cycling and only 1 quality session. Your ramp rate is stagnant, and you are far below your target CTL of 60. Volume and consistency must increase significantly to build your aerobic base under the 70/30 rule.",
+  "sport_trend_assessment_6_months": "Over the 180-day macro horizon, your training has been fragmented and sporadic, featuring long gaps in consistency, heavy reliance on casual e-bike commuting without structured tracking, and intermittent running blocks. To reach a CTL of 60 safely (targeting +1 to +2 per week), you need to establish a predictable, repeatable weekly routine blending Zone 2 aerobic work with targeted intervals and supplementary strength.",
+  "coach_verdict": "Given your suppressed HRV (28 ms), high-intensity intervals are strictly off-limits today. You should prioritize Priority 1: an easy Zone 2 Aerobic Endurance run to maintain running mechanics without adding undue systemic fatigue, or choose Priority 3 (Active Recovery/Mobility) if you feel acutely rundown. Avoid heavy strength work today to protect your recovery.",
   "today_options": {
     "priority_1": {
       "session_title": "Zone 2 Aerobic Base Run",
       "sport_type": "Running",
-      "intensity": "Zone 2 (RPE 4-5/10, HR ~125-145 bpm)",
-      "workout_details": "10-minute dynamic warm-up. 40 minutes continuous steady running in Zone 2 (target pace to keep heart rate strictly below 150 bpm). 5-minute cool-down walk and light stretching.",
-      "reason": "With your current CTL at 7.4 and an anemic 3-week volume, high-intensity intervals are secondary to building raw aerobic capacity. This session respects the 70/30 pyramidal rule by expanding your aerobic engine safely."
+      "intensity": "Zone 2 (RPE 4-5/10)",
+      "workout_details": "30-40 minutes easy continuous running. Keep heart rate strictly below 75% of max HR (approx. <145 bpm). Focus on smooth cadence and nasal breathing.",
+      "reason": "Maintains aerobic consistency and running frequency without driving up ATL or taxing your suppressed HRV status."
     },
     "priority_2": {
-      "session_title": "Cycling Torque & Base Endurance",
-      "sport_type": "Cycling",
-      "intensity": "Zone 2 with Low-Cadence Strength Blocks",
-      "workout_details": "10-minute warm-up. 45 minutes total: alternating 5 minutes at normal cadence (90 rpm) Zone 2 with 2 minutes at low cadence (60 rpm) Sweet Spot (approx. 210-230W) to build cycling torque and power without spiking systemic fatigue.",
-      "reason": "Addresses your cycling goals (20-min/5-min power) by integrating strength-endurance directly into a moderate aerobic ride, filling the gap left by zero recent cycling sessions."
+      "session_title": "Gym Core & Upper Body Maintenance",
+      "sport_type": "Strength",
+      "intensity": "Moderate (RPE 6/10)",
+      "workout_details": "30 minutes: Plank variations (3x45s), Hanging Leg Raises (3x10), Bench Press (3x8 @ moderate weight), and Lat Pulldowns or Pull-ups (3x8). Avoid heavy lower-body loading.",
+      "reason": "Supports aesthetic goals and core stability for running/cycling posture without creating heavy central nervous system fatigue."
     },
     "priority_3": {
-      "session_title": "Full Body Strength & Core Stability",
-      "sport_type": "Strength",
-      "intensity": "Moderate-Heavy Strength (RPE 7/10)",
-      "workout_details": "Barbell Back Squat: 3 sets x 6 reps (70% 1RM). Romanian Deadlift: 3 sets x 8 reps. Overhead Press: 3 sets x 8 reps. Weighted Plank: 3 sets x 45 seconds.",
-      "reason": "Maintains structural integrity, supports running power, and targets upper body aesthetics without adding high cardiovascular fatigue, serving as a solid alternative if running legs feel flat."
+      "session_title": "Active Recovery & Mobility",
+      "sport_type": "Recovery",
+      "intensity": "Very Low (RPE 2/10)",
+      "workout_details": "20-30 minutes of dynamic mobility work, foam rolling, and light stretching focusing on hips, calves, and thoracic spine.",
+      "reason": "Allows your body to adapt and recover given the suppressed HRV reading of 28 ms, preventing overtraining."
     }
   },
   "post_workout_recovery": {}

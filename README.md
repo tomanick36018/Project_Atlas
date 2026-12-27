@@ -1,6 +1,6 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-26 11:33:41*
+*Laatst bijgewerkt: 2026-12-27 11:42:59*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `7.2` / `60` (`12.0%` behaald)
@@ -13,37 +13,37 @@
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> Focus on Priority 1 today: A dedicated Zone 2 Aerobic session (Cycling or Running). Your acute load is low and legs are fresh after yesterday's light run. It is time to start laying down consistent aerobic bricks to ramp your CTL safely toward 60.
+> Because your fatigue is virtually zero, you are cleared for high-quality work, but your low CTL demands structural discipline. Priority 1 is a high-yield Threshold/VO2max indoor cycling interval workout to directly attack your 5-min and 20-min power goals while keeping orthopedic stress manageable.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Cycling - Zone 2 Aerobic Base Build (Cycling)
-* **Intensiteit:** `Zone 2 (145-170 W / HR 125-145 bpm)`
-* **Workout details:** Warm-up: 10 mins easy spin ramping to Z2. Main Set: 60 minutes smooth cadence (85-95 rpm) staying strictly within Zone 2. Cool-down: 5 mins easy spin.
-* **Waarom:** *Highest priority to safely elevate CTL and expand aerobic engine while minimizing impact stress following yesterday's run.*
+### 🥇 Prioriteit 1: Cycling - Cycling Threshold & VO2max Power Intervals
+* **Intensiteit:** `Zone 4 / Zone 5 (100%-115% FTP)`
+* **Workout details:** 15 min Z2 warmup with 3x30s high-cadence spins. Main Block: 4x4 min @ 105-110% FTP (270-285W) with 3 min Z1 recovery between sets. Cool-down: 10 min Z1/Z2.
+* **Waarom:** *You are fully rested with zero acute fatigue. Cycling allows high cardiovascular engine stress (targeting 5-min/20-min power goals) without running impact risk.*
 
-### 🥈 Prioriteit 2: Strength - Sport-Specific Lower Body & Core Strength
-* **Intensiteit:** `RPE 7-8/10 (Heavy/Moderate)`
-* **Workout details:** 1. Barbell Back Squat: 4x6 @ 70% 1RM. 2. Romanian Deadlift: 3x8. 3. Bulgarian Split Squats: 3x8/leg (Kettlebell). 4. Heavy Sandbag Carry: 3x45 sec. 5. Hanging Leg Raises: 3x12.
-* **Waarom:** *Legs are fresh. Strength work reinforces cycling torque, leg resilience for running, and upper/core aesthetics without adding excessive cardiovascular strain.*
+### 🥈 Prioriteit 2: Running - Zone 2 Aerobic Engine Run + Core Stability
+* **Intensiteit:** `Zone 2 (135-152 bpm / RPE 4-5)`
+* **Workout details:** 45 min continuous run strictly in Zone 2. Finish with 3x100m strides at 5km target pace (focus on relaxed form). Post-run: 10 min core circuit (sandbag deadbugs, planks).
+* **Waarom:** *Directly targets the 70% aerobic base rule to elevate CTL safely and lay the foundation for 5km running efficiency without overloading joint tissues.*
 
-### 🥉 Prioriteit 3: Cycling - Sweetspot Power Progression
-* **Intensiteit:** `Zone 3 / Sweetspot (225-240 W / 88-93% FTP)`
-* **Workout details:** Warm-up: 15 mins progressively building to FTP. Main Set: 3 x 8 mins @ 230-240 W with 3 mins recovery spin between sets. Cool-down: 10 mins easy spin.
-* **Waarom:** *Provides early-block high-yield quality effort to stimulate FTP and 20-min power target, usable only if feeling completely fresh and motivated.*
+### 🥉 Prioriteit 3: Strength - Leg Torque & Aesthetic Upper Body Strength
+* **Intensiteit:** `RPE 7-8 / Heavy Strength`
+* **Workout details:** A1. Barbell Back Squat 4x6 @ 75% 1RM. B1. Barbell Overhead Press 4x6. C1. Romanian Deadlift 3x8. D1. Incline Dumbbell/Barbell Bench Press 3x10. E1. Barbell Bicep Curls superset with Hanging Leg Raises 3x12.
+* **Waarom:** *Builds force production for cycling pedal torque and running economy, while hitting upper body aesthetic goals without adding cardiovascular fatigue.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate fatigue is minimal with a TSB near 0 (CTL 7.2, ATL 7.4). Yesterday's session was a light 5.3 km run (TSS 26). With low acute fatigue, your body is fully capable of taking on training stress today, but your baseline fitness is significantly detrained.
+Immediate training stress is minimal (ATL: 7.4, CTL: 7.2, TSB: -0.2). Having taken a rest day following a short 5.3km run on December 25th, you are completely fresh and ready to handle a structured stimulus today.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Over the past 21 days, training volume has been extremely low (5 sessions total, ~2.9 hours, 141 TSS). Acute fatigue (ATL) has settled near baseline, but consistency is lacking. Rebuilding daily training rhythm and aerobic density is the immediate priority.
+Acute training status over the past 21 days is extremely low, totaling under 3 hours of total work (141 load units across 5 sessions). Adaptation rate has stalled due to low consistency. We need to establish a consistent, progressive rhythm to ramp CTL safely.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Long-term fitness (CTL) has decayed from peak summer volume down to 7.2. Your target CTL of 60 requires a progressive, controlled ramp rate of +1 to +2 CTL per week over the coming months. 70% of training must focus on Zone 2 aerobic base building to safely support high-intensity quality work later.
+Long-term fitness (CTL) sits at an acute baseline of 7.2, far below your target of 60. Macro progression shows significant decay from previous summer peak loads. The primary focus over the next 16-24 weeks must be a disciplined, pyramidal build (+1 to +2 CTL per week) utilizing 70% aerobic volume paired with targeted high-intensity quality.

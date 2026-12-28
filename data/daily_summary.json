@@ -3437,5 +3437,43 @@
       "distance_km": 0
     },
     "quality": false
+  },
+  "2026-12-26": {
+    "sessions": 1,
+    "training_load": 2,
+    "hours": 0.44,
+    "distance_km": 1.7,
+    "running": {
+      "sessions": 1,
+      "distance_km": 1.7
+    },
+    "cycling_performance": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "cycling_commute": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "quality": false
+  },
+  "2026-12-28": {
+    "sessions": 1,
+    "training_load": 20,
+    "hours": 0.45,
+    "distance_km": 4.3,
+    "running": {
+      "sessions": 1,
+      "distance_km": 4.3
+    },
+    "cycling_performance": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "cycling_commute": {
+      "sessions": 0,
+      "distance_km": 0
+    },
+    "quality": false
   }
 }

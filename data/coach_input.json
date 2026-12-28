@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 11:41:18.287001",
+  "generated": "2026-12-28 14:01:49.378839",
   "profile_config": {
     "athlete": {
       "sports": [
@@ -53,12 +53,12 @@
   },
   "current_training_block": {
     "period_days": 21,
-    "start": "2026-12-05",
-    "end": "2026-12-25",
-    "sessions": 5,
-    "hours": 2.93,
-    "training_load": 141,
-    "running_sessions": 4,
+    "start": "2026-12-08",
+    "end": "2026-12-28",
+    "sessions": 7,
+    "hours": 3.82,
+    "training_load": 163,
+    "running_sessions": 6,
     "cycling_sessions": 0,
     "ebike_sessions": 0,
     "quality_sessions": 1
@@ -3502,10 +3502,48 @@
         "distance_km": 0
       },
       "quality": false
+    },
+    "2026-12-26": {
+      "sessions": 1,
+      "training_load": 2,
+      "hours": 0.44,
+      "distance_km": 1.7,
+      "running": {
+        "sessions": 1,
+        "distance_km": 1.7
+      },
+      "cycling_performance": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "cycling_commute": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "quality": false
+    },
+    "2026-12-28": {
+      "sessions": 1,
+      "training_load": 20,
+      "hours": 0.45,
+      "distance_km": 4.3,
+      "running": {
+        "sessions": 1,
+        "distance_km": 4.3
+      },
+      "cycling_performance": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "cycling_commute": {
+        "sessions": 0,
+        "distance_km": 0
+      },
+      "quality": false
     }
   },
   "performance_trends": {
-    "generated": "2026-12-27 11:41:18.261264",
+    "generated": "2026-12-28 14:01:49.347099",
     "cycling": {
       "rides_last_180_days": 17,
       "best_ftp": 246,
@@ -3515,14 +3553,14 @@
     }
   },
   "fitness_state": {
-    "CTL": 7.188468,
-    "ATL": 7.4019485,
-    "resting_hr": 50,
+    "CTL": 7.2083497,
+    "ATL": 7.684437,
+    "resting_hr": 54,
     "weight": 73.0
   },
   "garmin_data": {
     "sleep_score": "",
     "hrv_status": "",
-    "hrv_value": ""
+    "hrv_value": 34
   }
 }

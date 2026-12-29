@@ -1,49 +1,49 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-28 14:02:16*
+*Laatst bijgewerkt: 2026-12-29 13:26:17*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `7.2` / `60` (`12.0%` behaald)
 * **Vermoeidheid (ATL):** `7.7` | **Vorm (TSB):** `-0.5`
 * **Status:** **🔵 Fris / Herstel**
-* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (34 ms)`
+* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (37 ms)`
 
 ---
 
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> Because your HRV is suppressed (34 ms), executing high-intensity intervals today would risk systemic overreach. You must execute Priority 1 (Zone 2 Aerobic Endurance Cycling) to accumulate safe aerobic volume, or fall back to Priority 2 (Strength) to build torque capacity without cardiovascular strain.
+> Execute Priority 1 (Cycling Aerobic Base & Torque Drills). Your CTL is severely depleted at 7.2; we need high-quality aerobic volume on the bike to build fitness without excessive mechanical impact. Hit your targets strictly and do not drift above Zone 2.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Cycling - Zone 2 Aerobic Base Cycling
-* **Intensiteit:** `Zone 2 (145-170W / HR 125-142 bpm)`
-* **Workout details:** 10 min warm-up building to Zone 2. 55 min continuous steady riding at 150-165W (cadence 85-95 RPM). 5 min cool-down.
-* **Waarom:** *Highest priority to safely elevate daily load and start ramping CTL towards 60 without stressing your suppressed autonomic recovery system (HRV 34ms).*
+### 🥇 Prioriteit 1: Cycling - Cycling Aerobic Base & Torque Drills
+* **Intensiteit:** `Zone 2 (150-175W / HR 135-150 bpm)`
+* **Workout details:** 15 min warmup (building Zone 1 to Zone 2). 45 min steady Zone 2 at 160-170W (cadence 85-95 rpm). 4 x 1 min low-cadence torque reps (60 rpm at upper Zone 2) with 2 min easy recovery between. 10 min cool-down.
+* **Waarom:** *Top priority to safely ramp CTL and develop foundational aerobic capacity and pedal force without overstressing recovery.*
 
-### 🥈 Prioriteit 2: Strength - Cycling Torque & Aesthetic Upper Body Strength
-* **Intensiteit:** `RPE 7/10 (Controlled, submaximal)`
-* **Workout details:** Warm-up: 5 min mobility. Barbell Back Squat: 3x8 @ 65kg. Barbell Bench Press: 3x8 @ moderate weight. Barbell Overhead Press: 3x8. Heavy Sandbag Clean & Carry: 3x30m (70kg). Kettlebell Swings: 3x15 (20kg). Core: 3x60s Planks.
-* **Waarom:** *Provides sport-specific strength for cycling power and targets upper body aesthetics while avoiding cardiovascular fatigue.*
+### 🥈 Prioriteit 2: Running - Running Aerobic Endurance & Strides
+* **Intensiteit:** `Zone 2 (HR < 150 bpm) / RPE 5/10`
+* **Workout details:** 10 min dynamic warmup & light jog. 30 min steady Zone 2 running focused on quick cadence (170+ spm). 5 x 20-second relaxed strides on flat road with full walking recovery. 5 min walk cool-down.
+* **Waarom:** *Maintains run-specific impact tolerance and running economy toward your 5km goal while maintaining the 70/30 aerobic distribution.*
 
-### 🥉 Prioriteit 3: Running - Easy Zone 2 Recovery Run
-* **Intensiteit:** `Zone 2 (Pace ~6:00-6:30 min/km / HR < 143 bpm)`
-* **Workout details:** 35 minutes continuous light running strictly in Zone 2. Focus on light footstrike and cadence > 170 spm. Stop immediately if HR drifts above Zone 2.
-* **Waarom:** *Secondary endurance alternative to accumulate low-impact aerobic time if cycling is unavailable.*
+### 🥉 Prioriteit 3: Strength - Cycling Torque & Upper Body Aesthetics Strength
+* **Intensiteit:** `RPE 7-8 / Submaximal Heavy`
+* **Workout details:** Barbell Back Squat: 3x6 @ moderate-heavy weight. Overhead Press: 3x6. Romanian Deadlift: 3x8. Barbell Bicep Curls: 3x10 superset with Push-ups 3xMAX. Sandbag Front Carry: 3x45 seconds.
+* **Waarom:** *Develops core stability and leg power for cycling torque while addressing upper body aesthetics, suitable when additional cardio load is avoided.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Current CTL sits at 7.2 with an ATL of 7.7, yielding a neutral TSB (-0.5). However, your Garmin HRV is low at 34 ms, signaling suppressed autonomic recovery. Today's minor 4.3 km run (Load 20) provided minimal stress, but low HRV precludes any high-intensity work today.
+Immediate fatigue is low (ATL 7.7, CTL 7.2, TSB ~-0.5), following a short 4.3 km run yesterday. HRV is 37 ms, indicating adequate recovery to handle work, but overall work capacity is currently minimal. Today is prime for building targeted training load.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Over the past 21 days, total training load is extremely low (163 load across 3.82 hours and 7 sessions). Your acute volume has stagnated in a detrained state. Adaptation rate is currently flat due to high session infrequency and low overall volume.
+Over the past 21 days, you have logged only 3.82 hours across 7 short sessions with a total load of 163. Training volume has dropped significantly below baseline requirements. Your adaptation rate is stagnant, and your current load distribution lacks the structured volume needed to drive progress.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Long-term trend shows a severe decay in chronic load from mid-2026 peak levels down to CTL 7.2. Reaching your goal CTL of 60 requires a methodical, progressive rebuild at a safe ramp rate of +1 to +2 CTL per week. 70% of volume must be strictly low-intensity Zone 2.
+Long-term trend reveals a heavy decline from peak summer training blocks down to your current CTL of 7.2. Reaching your goal CTL of 60 requires a disciplined, progressive build averaging +1 to +2 CTL points per week. Re-establishing consistency in Zone 2 aerobic volume is mandatory.

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 12:41:21.012598",
+  "generated": "2026-12-31 12:57:19.619177",
   "profile_config": {
     "athlete": {
       "sports": [
@@ -3543,7 +3543,7 @@
     }
   },
   "performance_trends": {
-    "generated": "2026-12-30 12:41:20.976998",
+    "generated": "2026-12-31 12:57:19.595754",
     "cycling": {
       "rides_last_180_days": 17,
       "best_ftp": 246,
@@ -3561,6 +3561,6 @@
   "garmin_data": {
     "sleep_score": "",
     "hrv_status": "",
-    "hrv_value": 24
+    "hrv_value": 35
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 12:41:46.769350",
+  "generated": "2026-12-31 12:58:07.364395",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 7.7,
     "Form_TSB": -0.5
   },
-  "daily_load_assessment": "Immediate daily load is low following a minor 20-load run on Dec 28. However, your Garmin HRV status is critically suppressed at 24 ms. Low HRV combined with a missing sleep score indicates significant physiological strain or incomplete systemic recovery today, despite minimal recent daily fatigue.",
-  "acute_status_assessment_3_weeks": "In the current 21-day block, you logged only 7 sessions totaling 3.82 hours and 163 load points. Acute Training Load (ATL 7.68) and Fitness (CTL 7.21) are extremely low, resulting in a TSB of -0.47. You are in a detrained acute phase, but your nervous system is currently signaling recovery stress that prevents an immediate intense load jump.",
-  "sport_trend_assessment_6_months": "Long-term trend shows a major drop from your mid-2026 peak volume down to a near-zero CTL baseline (7.21). Your target of reaching CTL 60 safely requires a disciplined, step-by-step rebuilding phase (+1 to +2 CTL/week). With 70% of training needing to remain strictly in Zone 2 aerobic development, immediate focus must be re-establishing baseline volume without risking injury or illness.",
-  "coach_verdict": "Your suppressed HRV (24 ms) strictly forbids high-intensity quality intervals today under our strict coaching rules. Your primary objective today is an easy Zone 2 Aerobic Base session to safely stimulate aerobic recovery and build CTL without overloading your autonomic nervous system. Priority 1 is a low-intensity Zone 2 cycle, followed by submaximal strength maintenance as Priority 2, or active recovery as Priority 3.",
+  "daily_load_assessment": "Immediate training stress is minimal (last recorded workout was a light 20 TSS run on Dec 28). However, your Garmin HRV status is suppressed at 35 ms, signaling autonomic fatigue or system stress. High-intensity Z4/Z5 work is contraindicated today; top priority must focus on low-stress aerobic conditioning or strength maintenance.",
+  "acute_status_assessment_3_weeks": "Over the 21-day window, you recorded 7 sessions totaling 3.82 hours and 163 TSS. Your acute fatigue (ATL) is 7.68 and CTL is 7.21. Adaptation rate is currently stagnant due to low overall volume. Rebuilding consistency through low-intensity volume is essential before introducing aggressive interval blocks.",
+  "sport_trend_assessment_6_months": "Macro progression reveals a severe decline in CTL from summer peaks down to 7.21. Reaching your goal CTL of 60 requires a disciplined, progressive ramp rate (+1 to +2 CTL per week). The foundational 70/30 pyramidal distribution must be re-established, leveraging your base engine to support long-term cycling FTP and 5km running targets.",
+  "coach_verdict": "Execute Priority 1 (Zone 2 Aerobic Base Ride). Suppressed HRV (35 ms) dictates that high-intensity intervals are off the table today. A controlled Zone 2 session will safely stimulate aerobic adaptation, elevate your baseline CTL, and promote recovery without further straining your autonomic nervous system.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Low-Intensity Aerobic Base Cycling",
+      "session_title": "Zone 2 Aerobic Base Ride",
       "sport_type": "Cycling",
-      "intensity": "Zone 2 (142W - 193W, HR below 145 bpm)",
-      "workout_details": "60 minutes flat smooth outdoor or indoor trainer ride. Target power: 150-170W (60-65% FTP). Keep cadence steady at 85-95 RPM. Do NOT exceed Zone 2 on any hills.",
-      "reason": "Top priority due to suppressed HRV (24 ms). Zone 2 riding rebuilds your aerobic engine and raises CTL while keeping autonomic stress to a minimum."
+      "intensity": "Zone 2 (155-180W / 130-145 BPM)",
+      "workout_details": "75 minutes steady indoor or outdoor cycling. Maintain cadence between 85-95 RPM. Keep heart rate strictly below 145 BPM and power strictly under 180W.",
+      "reason": "Suppressed HRV (35 ms) requires strict fatigue management. Zone 2 cycling builds capillary density and mitochondrial base while keeping mechanical stress lower than running."
     },
     "priority_2": {
-      "session_title": "Submaximal Core & Torque Strength",
+      "session_title": "Foundational Torque & Core Strength",
       "sport_type": "Strength",
-      "intensity": "RPE 6/10 (Control and Form focus)",
-      "workout_details": "3 rounds: 8 Barbell Back Squats (moderate load, ~60kg), 10 Barbell Bench Press, 12 Sandbag Ground-to-Shoulder (70kg or lightened load), 15 Kettlebell Swings (20kg), and 30s Plank. Rest 90s between sets.",
-      "reason": "Maintains muscular torque for cycling and upper-body aesthetics without generating systemic cardiovascular fatigue."
+      "intensity": "RPE 7-8/10",
+      "workout_details": "Warm-up: Mobility & core activation. Main Set: Barbell Back Squat 3x6 (75kg), Romanian Deadlift 3x8 (70kg), Overhead Press 3x8 (40kg), Heavy Sandbag Hug Carry 3x45 sec, Hanging Leg Raises 3x12.",
+      "reason": "Provides a high structural training stimulus for cycling torque and running power without imposing central cardiovascular/autonomic stress on an impaired HRV day."
     },
     "priority_3": {
-      "session_title": "Active Recovery & Full-Body Mobility",
-      "sport_type": "Recovery",
-      "intensity": "Zone 1 / RPE 2/10",
-      "workout_details": "30 minutes easy walking or spin (<130W) followed by 20 minutes of targeted foam rolling (quads, hamstrings, calves) and dynamic mobility work (hip openers, thoracic extension).",
-      "reason": "If you feel lethargic or sluggish today, a complete recovery focus will help reset your HRV back into normal ranges for upcoming quality sessions."
+      "session_title": "Zone 2 Aerobic Base Run + Strides",
+      "sport_type": "Running",
+      "intensity": "Zone 2 (HR < 148 BPM) / RPE 4-5",
+      "workout_details": "40 minutes continuous easy running strictly in Zone 2. Finish with 4x15-second neuromuscular strides on flat turf at 90% effort with full 60-sec walking recovery between strides.",
+      "reason": "Maintains run-specific mechanical loading and leg speed without generating metabolic fatigue, keeping heart rate well below anaerobic threshold."
     }
   },
   "post_workout_recovery": {}

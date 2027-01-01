@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 12:58:07.364395",
+  "generated": "2027-01-01 13:31:31.974945",
   "athlete_inputs": {
     "sport_preference": "",
     "athlete_notes": "",
@@ -12,31 +12,31 @@
     "ATL": 7.7,
     "Form_TSB": -0.5
   },
-  "daily_load_assessment": "Immediate training stress is minimal (last recorded workout was a light 20 TSS run on Dec 28). However, your Garmin HRV status is suppressed at 35 ms, signaling autonomic fatigue or system stress. High-intensity Z4/Z5 work is contraindicated today; top priority must focus on low-stress aerobic conditioning or strength maintenance.",
-  "acute_status_assessment_3_weeks": "Over the 21-day window, you recorded 7 sessions totaling 3.82 hours and 163 TSS. Your acute fatigue (ATL) is 7.68 and CTL is 7.21. Adaptation rate is currently stagnant due to low overall volume. Rebuilding consistency through low-intensity volume is essential before introducing aggressive interval blocks.",
-  "sport_trend_assessment_6_months": "Macro progression reveals a severe decline in CTL from summer peaks down to 7.21. Reaching your goal CTL of 60 requires a disciplined, progressive ramp rate (+1 to +2 CTL per week). The foundational 70/30 pyramidal distribution must be re-established, leveraging your base engine to support long-term cycling FTP and 5km running targets.",
-  "coach_verdict": "Execute Priority 1 (Zone 2 Aerobic Base Ride). Suppressed HRV (35 ms) dictates that high-intensity intervals are off the table today. A controlled Zone 2 session will safely stimulate aerobic adaptation, elevate your baseline CTL, and promote recovery without further straining your autonomic nervous system.",
+  "daily_load_assessment": "Your immediate daily metrics show a very low training baseline with a CTL of 7.2 and ATL of 7.7. Last night's HRV is extremely suppressed at 24 ms, and sleep data is missing. Despite low fitness fatigue, the depressed autonomic recovery signals caution. Today requires a balanced approach between aerobic stimulus and managing nervous system readiness.",
+  "acute_status_assessment_3_weeks": "Over the past 21 days, you have recorded 7 sessions accumulating just 3.82 hours and 163 TSS. Volume is exceptionally low, consisting primarily of short, sporadic running sessions (6 runs, 0 cycling). This places you well below your target CTL ramp rate of +1 to +2 per week toward a goal of 60. You are operating in a severe under-training phase relative to your endurance potential.",
+  "sport_trend_assessment_6_months": "Looking across the 180-day macro horizon, training consistency has been fragmented with long stretches of inactivity interspersed with sporadic high-load cycling or running blocks. To reach a CTL of 60 safely, you need to establish a predictable weekly rhythm adhering strictly to the 70/30 pyramidal rule, heavily leaning into Zone 2 aerobic consistency to safely rebuild the engine.",
+  "coach_verdict": "Given your suppressed HRV (24 ms) and low acute training load, high-intensity intervals are strictly off the table today. You must prioritize Priority 1: a steady Zone 2 Aerobic Run to stimulate adaptation without spiking central nervous system fatigue.",
   "today_options": {
     "priority_1": {
-      "session_title": "Zone 2 Aerobic Base Ride",
-      "sport_type": "Cycling",
-      "intensity": "Zone 2 (155-180W / 130-145 BPM)",
-      "workout_details": "75 minutes steady indoor or outdoor cycling. Maintain cadence between 85-95 RPM. Keep heart rate strictly below 145 BPM and power strictly under 180W.",
-      "reason": "Suppressed HRV (35 ms) requires strict fatigue management. Zone 2 cycling builds capillary density and mitochondrial base while keeping mechanical stress lower than running."
+      "session_title": "Zone 2 Aerobic Base Run",
+      "sport_type": "Running",
+      "intensity": "Zone 2 (RPE 4-5/10)",
+      "workout_details": "30-40 minutes continuous easy running. Keep heart rate strictly below 145 bpm (approx. 75% of max HR 194). Focus on relaxed form and nasal breathing.",
+      "reason": "Accommodates your suppressed HRV (24 ms) by keeping systemic stress low while contributing directly to the 70% aerobic base priority and building weekly volume."
     },
     "priority_2": {
-      "session_title": "Foundational Torque & Core Strength",
+      "session_title": "Full Body Strength & Core Stability",
       "sport_type": "Strength",
-      "intensity": "RPE 7-8/10",
-      "workout_details": "Warm-up: Mobility & core activation. Main Set: Barbell Back Squat 3x6 (75kg), Romanian Deadlift 3x8 (70kg), Overhead Press 3x8 (40kg), Heavy Sandbag Hug Carry 3x45 sec, Hanging Leg Raises 3x12.",
-      "reason": "Provides a high structural training stimulus for cycling torque and running power without imposing central cardiovascular/autonomic stress on an impaired HRV day."
+      "intensity": "Moderate (RPE 7/10)",
+      "workout_details": "Squats (3x6 @ 70% 1RM), Romanian Deadlifts (3x8), Bench Press (3x8), and Weighted Planks (3x45s). Rest 90 seconds between sets.",
+      "reason": "Builds structural support for running power and cycling torque without adding cardiovascular strain, serving as a safe alternative given your low HRV."
     },
     "priority_3": {
-      "session_title": "Zone 2 Aerobic Base Run + Strides",
-      "sport_type": "Running",
-      "intensity": "Zone 2 (HR < 148 BPM) / RPE 4-5",
-      "workout_details": "40 minutes continuous easy running strictly in Zone 2. Finish with 4x15-second neuromuscular strides on flat turf at 90% effort with full 60-sec walking recovery between strides.",
-      "reason": "Maintains run-specific mechanical loading and leg speed without generating metabolic fatigue, keeping heart rate well below anaerobic threshold."
+      "session_title": "Active Recovery Spin",
+      "sport_type": "Cycling",
+      "intensity": "Zone 1 (Recovery)",
+      "workout_details": "30 minutes easy indoor or outdoor spin. Cadence above 90 RPM, power output under 55% of FTP (below 140W).",
+      "reason": "Promotes active blood flow to clear metabolic waste from recent activities while allowing complete nervous system sparing."
     }
   },
   "post_workout_recovery": {}

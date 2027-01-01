@@ -1,49 +1,49 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2026-12-31 12:58:07*
+*Laatst bijgewerkt: 2027-01-01 13:31:31*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `7.2` / `60` (`12.0%` behaald)
 * **Vermoeidheid (ATL):** `7.7` | **Vorm (TSB):** `-0.5`
 * **Status:** **🔵 Fris / Herstel**
-* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (35 ms)`
+* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (24 ms)`
 
 ---
 
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> Execute Priority 1 (Zone 2 Aerobic Base Ride). Suppressed HRV (35 ms) dictates that high-intensity intervals are off the table today. A controlled Zone 2 session will safely stimulate aerobic adaptation, elevate your baseline CTL, and promote recovery without further straining your autonomic nervous system.
+> Given your suppressed HRV (24 ms) and low acute training load, high-intensity intervals are strictly off the table today. You must prioritize Priority 1: a steady Zone 2 Aerobic Run to stimulate adaptation without spiking central nervous system fatigue.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Cycling - Zone 2 Aerobic Base Ride
-* **Intensiteit:** `Zone 2 (155-180W / 130-145 BPM)`
-* **Workout details:** 75 minutes steady indoor or outdoor cycling. Maintain cadence between 85-95 RPM. Keep heart rate strictly below 145 BPM and power strictly under 180W.
-* **Waarom:** *Suppressed HRV (35 ms) requires strict fatigue management. Zone 2 cycling builds capillary density and mitochondrial base while keeping mechanical stress lower than running.*
+### 🥇 Prioriteit 1: Running - Zone 2 Aerobic Base Run
+* **Intensiteit:** `Zone 2 (RPE 4-5/10)`
+* **Workout details:** 30-40 minutes continuous easy running. Keep heart rate strictly below 145 bpm (approx. 75% of max HR 194). Focus on relaxed form and nasal breathing.
+* **Waarom:** *Accommodates your suppressed HRV (24 ms) by keeping systemic stress low while contributing directly to the 70% aerobic base priority and building weekly volume.*
 
-### 🥈 Prioriteit 2: Strength - Foundational Torque & Core Strength
-* **Intensiteit:** `RPE 7-8/10`
-* **Workout details:** Warm-up: Mobility & core activation. Main Set: Barbell Back Squat 3x6 (75kg), Romanian Deadlift 3x8 (70kg), Overhead Press 3x8 (40kg), Heavy Sandbag Hug Carry 3x45 sec, Hanging Leg Raises 3x12.
-* **Waarom:** *Provides a high structural training stimulus for cycling torque and running power without imposing central cardiovascular/autonomic stress on an impaired HRV day.*
+### 🥈 Prioriteit 2: Strength - Full Body Strength & Core Stability
+* **Intensiteit:** `Moderate (RPE 7/10)`
+* **Workout details:** Squats (3x6 @ 70% 1RM), Romanian Deadlifts (3x8), Bench Press (3x8), and Weighted Planks (3x45s). Rest 90 seconds between sets.
+* **Waarom:** *Builds structural support for running power and cycling torque without adding cardiovascular strain, serving as a safe alternative given your low HRV.*
 
-### 🥉 Prioriteit 3: Running - Zone 2 Aerobic Base Run + Strides
-* **Intensiteit:** `Zone 2 (HR < 148 BPM) / RPE 4-5`
-* **Workout details:** 40 minutes continuous easy running strictly in Zone 2. Finish with 4x15-second neuromuscular strides on flat turf at 90% effort with full 60-sec walking recovery between strides.
-* **Waarom:** *Maintains run-specific mechanical loading and leg speed without generating metabolic fatigue, keeping heart rate well below anaerobic threshold.*
+### 🥉 Prioriteit 3: Cycling - Active Recovery Spin
+* **Intensiteit:** `Zone 1 (Recovery)`
+* **Workout details:** 30 minutes easy indoor or outdoor spin. Cadence above 90 RPM, power output under 55% of FTP (below 140W).
+* **Waarom:** *Promotes active blood flow to clear metabolic waste from recent activities while allowing complete nervous system sparing.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Immediate training stress is minimal (last recorded workout was a light 20 TSS run on Dec 28). However, your Garmin HRV status is suppressed at 35 ms, signaling autonomic fatigue or system stress. High-intensity Z4/Z5 work is contraindicated today; top priority must focus on low-stress aerobic conditioning or strength maintenance.
+Your immediate daily metrics show a very low training baseline with a CTL of 7.2 and ATL of 7.7. Last night's HRV is extremely suppressed at 24 ms, and sleep data is missing. Despite low fitness fatigue, the depressed autonomic recovery signals caution. Today requires a balanced approach between aerobic stimulus and managing nervous system readiness.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Over the 21-day window, you recorded 7 sessions totaling 3.82 hours and 163 TSS. Your acute fatigue (ATL) is 7.68 and CTL is 7.21. Adaptation rate is currently stagnant due to low overall volume. Rebuilding consistency through low-intensity volume is essential before introducing aggressive interval blocks.
+Over the past 21 days, you have recorded 7 sessions accumulating just 3.82 hours and 163 TSS. Volume is exceptionally low, consisting primarily of short, sporadic running sessions (6 runs, 0 cycling). This places you well below your target CTL ramp rate of +1 to +2 per week toward a goal of 60. You are operating in a severe under-training phase relative to your endurance potential.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Macro progression reveals a severe decline in CTL from summer peaks down to 7.21. Reaching your goal CTL of 60 requires a disciplined, progressive ramp rate (+1 to +2 CTL per week). The foundational 70/30 pyramidal distribution must be re-established, leveraging your base engine to support long-term cycling FTP and 5km running targets.
+Looking across the 180-day macro horizon, training consistency has been fragmented with long stretches of inactivity interspersed with sporadic high-load cycling or running blocks. To reach a CTL of 60 safely, you need to establish a predictable weekly rhythm adhering strictly to the 70/30 pyramidal rule, heavily leaning into Zone 2 aerobic consistency to safely rebuild the engine.

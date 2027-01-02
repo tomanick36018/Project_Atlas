@@ -1,49 +1,49 @@
 # 🏃‍♂️ Mijn AI Sportcoach Dashboard
 
-*Laatst bijgewerkt: 2027-01-01 13:31:31*
+*Laatst bijgewerkt: 2027-01-02 12:02:07*
 
 ## 📊 Actuele Trainingsstatus (Lopend Gemiddelde)
 * **Fitheid (CTL - Doel 60):** `7.2` / `60` (`12.0%` behaald)
 * **Vermoeidheid (ATL):** `7.7` | **Vorm (TSB):** `-0.5`
 * **Status:** **🔵 Fris / Herstel**
-* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (24 ms)`
+* **Slaapscore gisteravond:** `` | **Garmin HRV-status:** ` (30 ms)`
 
 ---
 
 ## 📋 Coach Verdict & Advies voor Vandaag
 > **Mijn gevoel vanochtend:** *"Geen opmerkingen ingevoerd."*
 > 
-> Given your suppressed HRV (24 ms) and low acute training load, high-intensity intervals are strictly off the table today. You must prioritize Priority 1: a steady Zone 2 Aerobic Run to stimulate adaptation without spiking central nervous system fatigue.
+> Given your suppressed HRV of 30 ms, priority 2 (Zone 2 Aerobic Endurance Run) is your primary mandate for today. While you need to build your fitness toward a CTL of 60, pushing high-intensity quality on a suppressed HRV violates our strict recovery management rules. Secure a steady aerobic base builder to stimulate adaptations safely without digging an autonomic hole.
 
 ---
 
 ## 🎯 Trainingskeuzes voor Vandaag (Gerangschikt op Prioriteit)
 *Kies zelf waar je vandaag zin in hebt of wat fysiek het beste voelt:*
 
-### 🥇 Prioriteit 1: Running - Zone 2 Aerobic Base Run
-* **Intensiteit:** `Zone 2 (RPE 4-5/10)`
-* **Workout details:** 30-40 minutes continuous easy running. Keep heart rate strictly below 145 bpm (approx. 75% of max HR 194). Focus on relaxed form and nasal breathing.
-* **Waarom:** *Accommodates your suppressed HRV (24 ms) by keeping systemic stress low while contributing directly to the 70% aerobic base priority and building weekly volume.*
+### 🥇 Prioriteit 1: Strength - Full Body Strength & Core Stability
+* **Intensiteit:** `Moderate / RPE 7`
+* **Workout details:** Powerrack Squat: 3x6 (RPE 7), Barbell Bench Press: 3x8 (chest/shoulders focus), Deadlift: 3x5, Weighted Plank: 3x45s.
+* **Waarom:** *Since your HRV is suppressed at 30 ms, lifting with moderate intensity allows you to maintain structural integrity and upper body aesthetic goals without taxing the central nervous system excessively like VO2max intervals would.*
 
-### 🥈 Prioriteit 2: Strength - Full Body Strength & Core Stability
-* **Intensiteit:** `Moderate (RPE 7/10)`
-* **Workout details:** Squats (3x6 @ 70% 1RM), Romanian Deadlifts (3x8), Bench Press (3x8), and Weighted Planks (3x45s). Rest 90 seconds between sets.
-* **Waarom:** *Builds structural support for running power and cycling torque without adding cardiovascular strain, serving as a safe alternative given your low HRV.*
+### 🥈 Prioriteit 2: Running - Zone 2 Aerobic Base Run
+* **Intensiteit:** `Zone 2 (Conversational pace)`
+* **Workout details:** 40 minutes continuous running at Zone 2 heart rate (approx. 115-135 bpm based on max HR 194). Keep cadence high (~170+ spm).
+* **Waarom:** *Adheres strictly to the 70/30 Pyramidal rule. Building the aerobic engine is foundational for your 5km running goal, and a controlled Zone 2 effort respects your current low HRV status.*
 
-### 🥉 Prioriteit 3: Cycling - Active Recovery Spin
-* **Intensiteit:** `Zone 1 (Recovery)`
-* **Workout details:** 30 minutes easy indoor or outdoor spin. Cadence above 90 RPM, power output under 55% of FTP (below 140W).
-* **Waarom:** *Promotes active blood flow to clear metabolic waste from recent activities while allowing complete nervous system sparing.*
+### 🥉 Prioriteit 3: Recovery - Active Recovery & Mobility
+* **Intensiteit:** `Zone 1 / Very Light`
+* **Workout details:** 20-30 minutes of dynamic stretching, foam rolling, and core mobility work in the gym or at home.
+* **Waarom:** *If fatigue manifests physically as you begin moving, pull back entirely to active recovery to protect your immune system and prepare your body for quality work later in the week.*
 
 ---
 
 ## 🔍 Diepgaande Trainingsanalyses
 
 ### 📅 Dagelijkse Belasting (1-Dag)
-Your immediate daily metrics show a very low training baseline with a CTL of 7.2 and ATL of 7.7. Last night's HRV is extremely suppressed at 24 ms, and sleep data is missing. Despite low fitness fatigue, the depressed autonomic recovery signals caution. Today requires a balanced approach between aerobic stimulus and managing nervous system readiness.
+Your immediate training stress is extremely low, with a CTL of 7.2 and ATL of 7.7, yielding a nearly neutral TSB. However, your HRV is suppressed at 30 ms and no sleep score is reported, suggesting underlying autonomic fatigue or incomplete recovery. Immediate load must be approached with caution despite the low fitness metrics.
 
 ### 📈 Actuele Trainingsstatus (3-Weken)
-Over the past 21 days, you have recorded 7 sessions accumulating just 3.82 hours and 163 TSS. Volume is exceptionally low, consisting primarily of short, sporadic running sessions (6 runs, 0 cycling). This places you well below your target CTL ramp rate of +1 to +2 per week toward a goal of 60. You are operating in a severe under-training phase relative to your endurance potential.
+Over the last 21-day training block, you have accumulated only 3.8 hours and a paltry training load of 163 across 7 sessions (predominantly running). This is well below the target ramp rate needed to reach a CTL of 60 safely (+1 to +2 per week). Volume and consistency are critically lagging behind your performance goals.
 
 ### 📊 Algemene Sporttrend (6-Maanden)
-Looking across the 180-day macro horizon, training consistency has been fragmented with long stretches of inactivity interspersed with sporadic high-load cycling or running blocks. To reach a CTL of 60 safely, you need to establish a predictable weekly rhythm adhering strictly to the 70/30 pyramidal rule, heavily leaning into Zone 2 aerobic consistency to safely rebuild the engine.
+The 6-month sport trend reveals sporadic training blocks with massive gaps in consistency, particularly on the cycling side despite your e-bike commute baseline. Your CTL remains stagnant in the single digits, far from the target of 60. To build toward your 5km running and 5-min/20-min cycling power goals, a structured, disciplined weekly routine must be established immediately.
